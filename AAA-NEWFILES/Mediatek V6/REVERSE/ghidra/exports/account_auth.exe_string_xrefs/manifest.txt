@@ -1,0 +1,114 @@
+PROGRAM=account_auth.exe
+IMAGE_BASE=00400000
+MATCHED_FUNCTIONS=31
+UNMATCHED_STRINGS=0
+
+FUNCTION FUN_00405890 @ 00405890
+  STRING CheckFrame::OnQueryAuthSignature
+FUNCTION FUN_0040cda0 @ 0040cda0
+  STRING LoginMgr::LoginByPasstoken
+  STRING login with passtoken
+FUNCTION FUN_0040dac0 @ 0040dac0
+  STRING https://account.xiaomi.com/pass/getCode?icodeType?=login?
+FUNCTION FUN_00444fa0 @ 00444fa0
+  STRING https://account.xiaomi.com/pass/getCode?icodeType?=login?
+FUNCTION FUN_0040dda0 @ 0040dda0
+  STRING \\.\Pipe\loginpro
+FUNCTION FUN_00410cc0 @ 00410cc0
+  STRING https://account.xiaomi.com/pass/register?&_locale=zh_CN
+  STRING https://account.xiaomi.com/pass/register?&_locale=en
+  STRING https://account.xiaomi.com/pass/forgetPassword?&_locale=zh_CN
+  STRING https://account.xiaomi.com/pass/forgetPassword?&_locale=en
+FUNCTION FUN_00413700 @ 00413700
+  STRING sla_challenge_service
+FUNCTION FUN_00413b50 @ 00413b50
+  STRING clientId = %s
+  STRING QueryAuthSignature code = %d,result_data = %s, msg = %s
+  STRING QueryAuthSignature raw result_data = %s
+  STRING SLA_Challenge start LoopWrite sign_len = %d, sign_data = %s
+  STRING SLA_Challenge LoopWrite end
+FUNCTION FUN_0043ea80 @ 0043ea80
+  STRING Content-Type: application/x-www-form-urlencoded
+  STRING clientId:MITUNES
+FUNCTION FUN_00441700 @ 00441700
+  STRING https://account.xiaomi.com/pass/serviceLogin
+  STRING https://account.xiaomi.com/
+  STRING Cookie: passToken=
+FUNCTION FUN_0043f140 @ 0043f140
+  STRING https://account.xiaomi.com/pass/serviceLogin
+FUNCTION FUN_004439b0 @ 004439b0
+  STRING https://account.xiaomi.com/pass/serviceLogin
+  STRING Cookie: passToken=
+  STRING https://unlock.update.miui.com
+  STRING &clientSign=
+FUNCTION FUN_0043fd90 @ 0043fd90
+  STRING https://account.xiaomi.com/pass/serviceLoginAuth2
+  STRING https://account.xiaomi.com/
+  STRING Cookie: ick=
+FUNCTION FUN_004452a0 @ 004452a0
+  STRING https://account.xiaomi.com/pass/serviceLoginAuth2
+FUNCTION FUN_00442820 @ 00442820
+  STRING https://account.xiaomi.com/
+  STRING https://account.xiaomi.com/pass/loginStep2
+  STRING Cookie: step1Token =
+FUNCTION FUN_00442f20 @ 00442f20
+  STRING https://account.xiaomi.com/
+  STRING Cookie: passToken=
+  STRING https://account.xiaomi.com/pass/logout
+FUNCTION FUN_00440790 @ 00440790
+  STRING https://account.xiaomi.com/
+  STRING ssecurity
+  STRING nonce
+  STRING passToken=
+  STRING passToken
+FUNCTION FUN_00451b60 @ 00451b60
+  STRING nonce
+  STRING clientId
+  STRING /api/v1/flash/applyBind
+FUNCTION FUN_00451210 @ 00451210
+  STRING nonce
+  STRING without nonce for code:%d
+  STRING clientId
+  STRING /api/v2/flash/userStatus
+FUNCTION FUN_004508f0 @ 004508f0
+  STRING nonce
+  STRING without nonce for code:%d
+  STRING invalid nonce field (MUST stringValue type)
+  STRING /api/v2/nonce
+FUNCTION FUN_00452e90 @ 00452e90
+  STRING nonce
+  STRING clientId
+  STRING flashToken
+  STRING /api/v1/flash/ahaFlash
+  STRING /api/v1/mtk/flash/ahaFlash
+  STRING unlock signature request fail:%d reason:%s
+FUNCTION FUN_00452570 @ 00452570
+  STRING nonce
+  STRING clientId
+  STRING /api/v1/flash/unbindPc
+FUNCTION FUN_00442250 @ 00442250
+  STRING https://account.xiaomi.com/pass/user/login/region
+  STRING Cookie: passToken=
+FUNCTION FUN_00443560 @ 00443560
+  STRING https://unlock.update.miui.com
+  STRING https://ru-unlock.update.intl.miui.com
+  STRING https://in-unlock.update.intl.miui.com
+  STRING https://eu-unlock.update.intl.miui.com
+  STRING https://unlock.update.intl.miui.com
+FUNCTION FUN_00444330 @ 00444330
+  STRING serviceToken=
+FUNCTION FUN_00444bc0 @ 00444bc0
+  STRING http://api.account.xiaomi.com/pass/usersCard
+FUNCTION FUN_004482b0 @ 004482b0
+  STRING User-Agent: XiaomiPCSuite
+  STRING Cookie: serviceToken=
+FUNCTION FUN_0044c8f0 @ 0044c8f0
+  STRING nonce=
+FUNCTION FUN_004540c0 @ 004540c0
+  STRING signature
+FUNCTION FUN_00453f90 @ 00453f90
+  STRING joinedStr = %s
+FUNCTION FUN_00450720 @ 00450720
+  STRING joinedStr = %s
+
+UNMATCHED:

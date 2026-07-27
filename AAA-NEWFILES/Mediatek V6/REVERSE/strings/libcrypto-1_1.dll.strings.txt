@@ -1,0 +1,175 @@
+  Challenge String: %s
+challenge
+\kCMS_AuthenticatedData
+d.authenticatedData
+authAttrs
+unauthAttrs
+name translation failed
+ladder post failure
+ec_GF2m_simple_ladder_post
+get raw key failed
+challengePassword
+authorityKeyIdentifier
+X509v3 Authority Key Identifier
+serverAuth
+TLS Web Server Authentication
+clientAuth
+TLS Web Client Authentication
+authorityInfoAccess
+Authority Information Access
+id-smime-ct-authData
+id-smime-aa-timeStampToken
+id-regCtrl-regToken
+id-regCtrl-authenticator
+id-aca-authenticationInfo
+documentAuthor
+homePostalAddress
+setct-PANToken
+setct-AuthResBaggage
+setct-AuthRevReqBaggage
+setct-AuthRevResBaggage
+setct-CapTokenSeq
+setct-AuthReqTBS
+setct-AuthResTBS
+setct-AuthResTBSX
+setct-AuthTokenTBS
+setct-CapTokenData
+setct-CapTokenTBS
+setct-AuthRevReqTBS
+setct-AuthRevResData
+setct-AuthRevResTBS
+setct-AuthReqTBE
+setct-AuthResTBE
+setct-AuthResTBEX
+setct-AuthTokenTBE
+setct-CapTokenTBE
+setct-CapTokenTBEX
+setct-AuthRevReqTBE
+setct-AuthRevResTBE
+setct-AuthRevResTBEB
+setext-miAuth
+merchant initiated auth
+setCext-TokenIdentifier
+setCext-TokenType
+setAttr-TokenType
+setAttr-Token-EMV
+setAttr-Token-B0Prime
+ICC or token signature
+msSmartcardLogin
+Microsoft Smartcard Login
+postalCode
+postalAddress
+postOfficeBox
+authorityRevocationList
+pkInitClientAuth
+PKINIT Client Auth
+AuthRSA
+auth-rsa
+AuthECDSA
+auth-ecdsa
+AuthPSK
+auth-psk
+AuthDSS
+auth-dss
+AuthGOST01
+auth-gost01
+AuthGOST12
+auth-gost12
+AuthSRP
+auth-srp
+AuthNULL
+auth-null
+id-smime-ct-authEnvelopedData
+AuthANY
+auth-any
+CMC Certificate Authority
+CMC Registration Authority
+parse_http_line1
+Rk%s %s HTTP/1.0
+https
+unauthorized
+PKCS12_AUTHSAFES
+authsafes
+PKCS12_unpack_authsafes
+auth_attr
+unauth_attr
+uri authority unsupported
+token
+no time stamp token
+token not present
+token present
+int_ts_RESP_verify_token
+unknown ttyget errno value
+%8sLast Update: 
+unable to get certs public key
+unable to get issuer certificate
+unable to get certificate CRL
+unable to get local issuer certificate
+authority and subject key identifier mismatch
+authority and issuer serial number mismatch
+unable to get CRL issuer certificate
+%*snamingAuthority: 
+%*s  admissionAuthorityId: 
+%*s  namingAuthorityText: 
+%*s  namingAuthorityUrl: 
+%*sadmissionAuthority:
+%*s  admissionAuthority:
+akNAMING_AUTHORITY
+admissionAuthority
+FZknamingAuthority
+hBknamingAuthorityId
+namingAuthorityUrl
+namingAuthorityText
+AUTHORITY_KEYID
+AUTHORITY_INFO_ACCESS
+unable to get issuer details
+unable to get issuer keyid
+i2v_AUTHORITY_INFO_ACCESS
+v2i_AUTHORITY_INFO_ACCESS
+v2i_AUTHORITY_KEYID
+ADMISSIONS_get0_admissionAuthority
+ADMISSIONS_get0_namingAuthority
+ADMISSIONS_set0_admissionAuthority
+ADMISSIONS_set0_namingAuthority
+ADMISSION_SYNTAX_get0_admissionAuthority
+ADMISSION_SYNTAX_set0_admissionAuthority
+AUTHORITY_INFO_ACCESS_free
+AUTHORITY_INFO_ACCESS_it
+AUTHORITY_INFO_ACCESS_new
+AUTHORITY_KEYID_free
+AUTHORITY_KEYID_it
+AUTHORITY_KEYID_new
+NAMING_AUTHORITY_free
+NAMING_AUTHORITY_get0_authorityId
+NAMING_AUTHORITY_get0_authorityText
+NAMING_AUTHORITY_get0_authorityURL
+NAMING_AUTHORITY_it
+NAMING_AUTHORITY_new
+NAMING_AUTHORITY_set0_authorityId
+NAMING_AUTHORITY_set0_authorityText
+NAMING_AUTHORITY_set0_authorityURL
+OCSP_REQ_CTX_http
+PKCS12_AUTHSAFES_it
+PKCS12_pack_authsafes
+PROFESSION_INFO_get0_namingAuthority
+PROFESSION_INFO_set0_namingAuthority
+TS_RESP_get_token
+TS_RESP_verify_token
+X509_CRL_http_nbio
+X509_VERIFY_PARAM_get_auth_level
+X509_VERIFY_PARAM_set_auth_level
+X509_get0_authority_issuer
+X509_get0_authority_key_id
+X509_get0_authority_serial
+X509_http_nbio
+d2i_AUTHORITY_INFO_ACCESS
+d2i_AUTHORITY_KEYID
+d2i_NAMING_AUTHORITY
+i2d_AUTHORITY_INFO_ACCESS
+i2d_AUTHORITY_KEYID
+i2d_NAMING_AUTHORITY
+#curl-for-win Code Signing Authority1,0*
+#curl-for-win Code Signing Authority0
+The OpenSSL Project, https://www.openssl.org/
+Copyright 1998-2020 The OpenSSL Authors. All rights reserved.
+Translation

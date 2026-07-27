@@ -1,0 +1,51 @@
+# Old history residue (locked pack; delete after reboot if still present)
+.git_TO_DELETE/
+.git_TO_DELETE/**
+
+# Local temp / tooling downloads
+.tmp_tools/
+tmp/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Large stock firmware images (too big for GitHub; keep locally)
+firmware/
+firmware/**
+
+# Local tool databases / session DBs (SP Flash Tool, etc.)
+DataFiles/database.db
+DataFiles/**/*.db
+*.sqlite
+*.sqlite3
+
+# Ghidra project binary databases (keep decompiled .c exports only)
+**/*.rep/
+**/*.gpr
+**/*.gbf
+**/~index.dat
+**/~index.bak
+**/~journal.bak
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# Optional local secrets (sessions are redacted placeholders; still ignore live dumps)
+# Uncomment if you ever re-import real tokens:
+# tools/xiaomi_mtk_auth/sessions/
+# tools/xiaomi_mtk_auth/out/*-challenge.bin
+
+# Desktop captures (PII risk)
+tools/chimera_candidate/*.png
+tools/chimera_candidate/*.jpg
+

@@ -1,0 +1,109 @@
+>AUTHu+
+AUTHu5
+httponly
+#HttpOnly_
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/docs/http-cookies.html
+NTLM auth restarted
+%sAuthorization: NTLM %s
+NTLM handshake failure (bad type-2 message). Target Info Offset Len is set incorrect by the peer
+LOGIN
+XOAUTH2
+auth-int
+auth-conf
+AUTHENTICATE
+auth=Bearer %s
+Unsupported SASL authentication mechanism
+Failed to get recent socket
+Can't get the size of %s
+Can't get the size of file.
+unsupported parameter to CURLOPT_FTPSSLAUTH: %d
+AUTH %s
+HTTPS
+%sAuthorization: Basic %s
+Proxy-authorization:
+Authorization:
+%s auth using %s with user '%s'
+Authentication problem. Ignoring this.
+Ignoring duplicate digest auth header.
+Chunky upload is not supported by HTTP 1.0
+%s HTTP/%s
+Failed sending POST request
+Internal HTTP POST error!
+Could not get Content-Type header line!
+Failed sending HTTP POST request
+Failed sending HTTP request
+HTTP/
+Connection closure while negotiating auth (HTTP 1.0?)
+HTTP error before end of send, stop sending
+Keep sending data to get tossed away!
+ HTTP/%d.%d %d
+Lying server, not serving HTTP/2
+ HTTP %3d
+HTTP 1.0, assume close after body
+HTTP/1.0 proxy connection set to keep alive!
+HTTP/1.1 proxy connection set close!
+HTTP/1.0 connection set to keep alive!
+WWW-Authenticate:
+Proxy-authenticate:
+%sAuthorization: Digest %s
+Establish HTTP proxy tunnel to %s:%hu
+CONNECT %s HTTP/%s
+HTTP/1.%d %d
+Received HTTP code %d from proxy after CONNECT
+LOGIN %s %s
+AUTHENTICATE %s %s
+AUTHENTICATE %s
+No known authentication mechanisms supported!
+LOGINDISABLED
+AUTH=
+Authentication cancelled
+login
+AUTH %s %s
+Authentication failed: %d
+MAIL FROM:%s AUTH=%s
+MAIL FROM:%s AUTH=%s SIZE=%s
+SOCKS5 GSSAPI per-message authentication is not supported.
+No authentication method was acceptable. (It is quite likely that the SOCKS5 server wanted a username/password, since none was supplied to the server on this connection.)
+No authentication method was acceptable.
+Error in the HTTP2 framing layer
+HTTP response code said error
+Internal problem setting up the POST
+Peer certificate cannot be authenticated with given CA certificates
+Unrecognized or bad HTTP Content or Transfer-Encoding
+Login denied
+AUTHENTICATION
+HTTP server doesn't seem to support byte ranges. Cannot resume.
+Simulate a HTTP 304 response!
+Switch from POST to GET
+Disables POST, goes with %s
+Re-used connection seems dead, get a new one
+http_proxy
+NTLM picked AND auth done set, clear picked!
+NTLM-proxy picked AND auth done set, clear picked!
+https
+SSL: no alternative certificate subject name matches target host name '%s'
+SSL: certificate subject name '%s' does not match target host name '%s'
+http/1.1
+NPN, negotiated HTTP1.1
+NPN, no overlap, use HTTP1.1
+SSL: couldn't get peer certificate!
+SSL: couldn't get X509-issuer name!
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0 
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+The cURL library, http://curl.haxx.se/
+http://curl.haxx.se/docs/copyright.html
+Translation

@@ -1,0 +1,16 @@
+{
+    "qs":  "",
+    "code":  70016,
+    "description":  "登录验证失败",
+    "securityStatus":  0,
+    "_sign":  "",
+    "sid":  "unlockApi",
+    "result":  "error",
+    "miDemo":  0,
+    "captchaUrl":  null,
+    "callback":  "https://unlock.update.miui.com/sts",
+    "location":  "",
+    "pwd":  0,
+    "child":  0,
+    "desc":  "登录验证失败"
+}

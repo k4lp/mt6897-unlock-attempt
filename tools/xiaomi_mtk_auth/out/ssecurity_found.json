@@ -1,0 +1,19 @@
+{
+  "notificationUrl": "",
+  "ssecurity": "<SSECURITY>",
+  "code": 0,
+  "passToken": "<PASS_TOKEN>",
+  "description": "成功",
+  "securityStatus": 0,
+  "nonce": 0,
+  "userId": "<USER_ID>",
+  "cUserId": "<CUSER_ID>",
+  "result": "ok",
+  "psecurity": "<PSECURITY>",
+  "miDemo": 0,
+  "captchaUrl": null,
+  "location": "https://unlock.update.miui.com/sts?d=<DEVICE_ID>&auth=<STS_AUTH>&nonce=<STS_NONCE>&_ssign=<STS_SSIGN>&p_ur=IN&p_idc=India",
+  "pwd": 1,
+  "child": 0,
+  "desc": "成功"
+}

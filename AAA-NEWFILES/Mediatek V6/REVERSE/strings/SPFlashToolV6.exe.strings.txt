@@ -1,0 +1,158 @@
+auth file: %s,
+get DA HW info start
+get DA HW info successed, XML: %s
+auth-file
+auth_file_option
+auth_file
+authentication file path.
+SPFlashToolV6.exe -a auth_file.auth -f flash.xml -c download
+auth file
+POST operation failed, error string: %s
+POST operation failed, status code: %d
+POST operation success!
+test: POST operation receive reponse data: %s
+GET operation failed, error string: %s
+GET operation failed, status code: %d
+GET operation success!
+test: GET operation receive reponse data: %s
+Authorization
+test: device tracking post data: %s
+http://mcdat06.gcn.mediatek.inc:8083/api/flash/
+postFinished
+:/images/xiaomi_480px.png
+<html><head/><body><p align="center"><span style=" font-family:'Roboto','-apple-system','apple color emoji','BlinkMacSystemFont','Segoe UI','Roboto','Oxygen-Sans','Ubuntu','Cantarell','Helvetica Neue','sans-serif'; font-size:16px; color:#000000; background-color:#ffffff;">----&gt;&gt;&gt;&gt;No need anyfile&lt;&lt;&lt;&lt;----</span></p><p align="center"><span style=" font-family:'Roboto','-apple-system','apple color emoji','BlinkMacSystemFont','Segoe UI','Roboto','Oxygen-Sans','Ubuntu','Cantarell','Helvetica Neue','sans-serif'; font-size:16px; color:#000000; background-color:#ffffff;">1. Select model &quot;Flash ENG Preloader&quot; or &quot;Stock Preloader&quot;</span></p><p align="center"><span style=" font-family:'Roboto','-apple-system','apple color emoji','BlinkMacSystemFont','Segoe UI','Roboto','Oxygen-Sans','Ubuntu','Cantarell','Helvetica Neue','sans-serif'; font-size:16px; color:#000000; background-color:#ffffff;">2. Conect devices to MTK Mode</span></p><p align="center"><span style=" font-family:'Roboto','-apple-system','apple color emoji','BlinkMacSystemFont','Segoe UI','Roboto','Oxygen-Sans','Ubuntu','Cantarell','Helvetica Neue','sans-serif'; font-size:16px; color:#000000; background-color:#ffffff;">Note: Find devices on (FMI On) not support!</span></p><p align="center"><span style=" font-family:'Roboto','-apple-system','apple color emoji','BlinkMacSystemFont','Segoe UI','Roboto','Oxygen-Sans','Ubuntu','Cantarell','Helvetica Neue','sans-serif'; font-size:16px; color:#000000; background-color:#ffffff;">- Zircon model is best to use &quot;Firmware Upgrade&quot; and Flash all IMAGES</span></p></body></html>
+<html><head/><body><p>Copyright (c) 2024, MediaTek Inc. this tool edit by Dev Ammargsm</p><p><a href="https://t.me/ammargsm"><span style=" text-decoration: underline; color:#0000ff;">AmmarGsm</span></a></p></body></html>
+ahgffxiaomiauthammargsmforyouhah
+https://xiaomiauth.net/apiv3/mtkengfile/
+authHistory
+Authentication File
+label_authFile
+pushButton_authFile
+comboBox_authFilePath
+statusLable
+Open AUTH File...
+The authFile history list size is %d.
+/auth_sv5.auth
+lastAuthDir
+Authentication File (*.auth);;All Files(*.*)
+https://matauthtool.com/Api/V2/mtkfile/devices.xml
+matauth
+mtkflash
+LoadAuthFile
+https://api.telegram.org/bot%1/sendMessage
+auth received: 
+https://user.matauthtool.com/register.php
+https://api.telegram.org/bot%1/getUpdates?offset=%2
+btlogin
+Xiaomi MTK  V6
+Login 
+Welcome to Ammargsm mtk v5 
+your auth order code is 
+https://xiaomiauth.org/serverstatus
+Authenticated
+Auth Data : 
+Successfully received the last authentication
+Executing Auth Flash...
+Error parsing JSON!
+Authorizing operation... 
+mtkv6
+../SP_Flash_Tool_src_6.2136/Utility/LogInfoSetting.cpp
+Get SendMail function error
+@mediatek.com
+open json file failed: %s
+parse json file error[%s].
+Release.json
+parseJsonFile
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DA2F63A79D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DA2F63A69D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DF4527A29D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DF4527A19D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>p
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DCB31E939D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DCB31E929D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DC8834429D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DC8834419D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DA2F63AF9D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DA2F63AE9D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>"F?
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:DC88343E9D7111E08512CC02F8910526" xmpMM:InstanceID="xmp.iid:DC5885409D7111E08512CC02F8910526" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:3669A819649DE011BF55F6140880C7E9" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>
+" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:981E69B63388E011865082FDF31A278E" xmpMM:DocumentID="xmp.did:96A0D6148DBF11E0A399C94CD432DA53" xmpMM:InstanceID="xmp.iid:96A0D6138DBF11E0A399C94CD432DA53" xmp:CreatorTool="Adobe Photoshop CS5 Windows"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:C17C6D4C198DE01197CDA60574739145" stRef:documentID="xmp.did:981E69B63388E011865082FDF31A278E"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>
+Login failed:
+Authentication required
+QHttp
+HTTP request failed
+:HTTPS connection requested but SSL support not compiled in
+Host requires authentication
+Invalid HTTP chunked body
+Invalid HTTP response header
+Proxy authentication required
+Proxy requires authentication
+QHttpSocketEngine
+(Did not receive HTTP response from proxy
+#Error communicating with HTTP proxy
+/Error parsing authentication request from proxy
+Could not get array data
+Could not get query info
+Could not get statement info
+0Logging in to %1 failed: authentication required
+QNetworkAccessHttpBackend
+Print to File (Postscript)
+Export to PostScript
+Proxy authentication failed
+Proxy authentication failed: %1
+Bad HTTP request
+Z%1 is not a valid target name in a processing instruction. It must be a %2 value, e.g. %3.
+2No casting is possible with %1 as the target type.
+~The target name in a processing instruction cannot be %1 in any combination of upper and lower case. Therefore, is %2 invalid.
+-The target namespace of a %1 cannot be empty.
+on_btlogin_clicked
+on_btauth_clicked
+on_pushButton_authFile_clicked
+on_comboBox_authFilePath_activated
+14LogInfoSetting
+23AuthFileHistoryComboBox
+St15_Sp_counted_ptrIP14LogInfoSettingLN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceI14LogInfoSettingSaIS0_ELN9__gnu_cxx12_Lock_policyE2EE
+SLA_Challenge.dll
+_ZN10QJsonArray7detach2Ej
+_ZN10QJsonArrayC1ERKS_
+_ZN10QJsonArrayD1Ev
+_ZN10QJsonValue27stringDataFromQStringHelperERK7QString
+_ZN10QJsonValueC1ERK7QString
+_ZN10QJsonValueD1Ev
+_ZN11QJsonObjectC1Ev
+_ZN11QJsonObjectD1Ev
+_ZN11QJsonObjectixERK7QString
+_ZN11QTranslator4loadERK7QStringS2_S2_S2_
+_ZN11QTranslatorC1EP7QObject
+_ZN11QTranslatorD1Ev
+_ZN13QJsonDocument8fromJsonERK10QByteArrayP15QJsonParseError
+_ZN13QJsonDocumentD1Ev
+_ZN16QCoreApplication16removeTranslatorEP11QTranslator
+_ZN16QCoreApplication17installTranslatorEP11QTranslator
+_ZN16QCoreApplication9translateEPKcS1_S1_i
+_ZNK10QJsonArray2atEi
+_ZNK10QJsonArray4sizeEv
+_ZNK10QJsonArray8containsERK10QJsonValue
+_ZNK10QJsonValue5toIntEi
+_ZNK10QJsonValue6toBoolEb
+_ZNK10QJsonValue7toArrayEv
+_ZNK10QJsonValue8toObjectEv
+_ZNK10QJsonValue8toStringEv
+_ZNK10QJsonValueeqERKS_
+_ZNK11QJsonObject8containsERK7QString
+_ZNK11QJsonObjectixERK7QString
+_ZNK13QJsonDocument6objectEv
+_ZNK13QJsonDocument8isObjectEv
+_ZNK13QJsonValueRef7toArrayEv
+_ZNK13QJsonValueRef7toValueEv
+_ZNK13QJsonValueRef8toObjectEv
+_ZNK15QJsonParseError11errorStringEv
+_ZN8QPainter9translateERK7QPointF
+_ZN21QNetworkAccessManager4postERK15QNetworkRequestRK10QByteArray
+_ZN11QHeaderView13doItemsLayoutEv
+nullptr != sla_trans
+Smart Phone Flash Tool V6 Xiaomi TOOL
+:/translations
+Copyright (c) 2020-2021, MediaTek Inc. All rights reserved.
+MediaTek Smart Phone Flash Tool V6
+json_doc.isObject()
+ HTTP
+0HTTPS
+0 HTTP
+Postscrip
+0 PostScript

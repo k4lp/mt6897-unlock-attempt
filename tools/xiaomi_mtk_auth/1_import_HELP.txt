@@ -1,0 +1,9 @@
+STEP 1 — Put your Xiaomi tokens here by running this in PowerShell
+(after you log in with LoginPro.exe):
+
+cd C:\UnlockPOCOX6Pro\tools\xiaomi_mtk_auth
+
+python cli_auth_flow.py import --user-id YOUR_UID --ssecurity YOUR_SSECURITY --service-token YOUR_ST --pass-token YOUR_PT
+
+LoginPro is here:
+C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\mi\LoginPro.exe

@@ -1,0 +1,10 @@
+flashtool_cleanup
+flashtool_connect_device
+flashtool_create_session
+flashtool_destroy_session
+flashtool_enter_mode
+flashtool_env_set_log
+flashtool_execute_command
+flashtool_get_last_error_msg
+flashtool_scan_device
+flashtool_startup

@@ -1,0 +1,9 @@
+POST 
+krb5 client get cred
+invalid challenge length
+http request
+https proxy request
+challenge is different
+bad authentication type
+The OpenSSL Project, http://www.openssl.org/
+Translation

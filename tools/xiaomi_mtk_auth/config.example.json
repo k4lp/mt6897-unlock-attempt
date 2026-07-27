@@ -1,0 +1,20 @@
+{
+  "region": "global",
+  "client_id": "mtkFlash",
+  "client_version": "6.3.706.22",
+  "user_agent": "XiaomiPCSuite",
+  "app_id": "miui_unlocktool_client",
+  "device_label": "MITUNES",
+  "hosts": {
+    "cn": "https://unlock.update.miui.com",
+    "global": "https://unlock.update.intl.miui.com",
+    "eu": "https://eu-unlock.update.intl.miui.com",
+    "in": "https://in-unlock.update.intl.miui.com",
+    "ru": "https://ru-unlock.update.intl.miui.com"
+  },
+  "passport_base": "https://account.xiaomi.com",
+  "sid": "unlockApi",
+  "sla_dll": "C:\\\\UnlockPOCOX6Pro\\\\AAA-NEWFILES\\\\Mediatek V6\\\\SLA_Challenge1.dll",
+  "session_dir": "sessions",
+  "out_dir": "out"
+}

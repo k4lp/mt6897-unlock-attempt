@@ -1,0 +1,31 @@
+e:\home\mtk14060\workspace\autoscript_v6_4.7\project\wcp2_cleanroom\da\download_agent_main\sp_flashtool_v6\flash-lib-chimaera\flash\mt.bootrom\brom\boot_rom.cpp
+get hw id error. return 0x%X
+get sw version error. return 0x%X
+set target flash mode 
+long __thiscall BootRom::send_auth_file(const unsigned char *,unsigned int)
+BROM_SCMD_SEND_AUTH error. code 0x%X
+long __thiscall BootRom::get_me_id(unsigned char **)
+BROM_SCMD_GET_ME_ID error. code 0x%X
+long __thiscall BootRom::qualify_host(const struct sla_callbacks_t *)
+struct sla_callbacks_t or it's function member is nullptr.
+BROM_SCMD_SLA error. code 0x%X
+get security config.
+BROM said that Need AUTH file.
+Send auth.
+<brom_hw_info><version>1.0</version><chip_hw_code>0x%X</chip_hw_code><chip_hw_sub_code>0x%X</chip_hw_sub_code><chip_hw_version>0x%X</chip_hw_version><chip_sw_version>0x%X</chip_sw_version><me_id>%s</me_id><soc_id>%s</soc_id><security_boot_enabled>%s</security_boot_enabled><security_da_auth_enabled>%s</security_da_auth_enabled><security_sla_enabled>%s</security_sla_enabled></brom_hw_info>
+Get Module CLSID[%s]
+class boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &__thiscall boost::property_tree::basic_ptree<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct std::less<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > >::get_child(const class boost::property_tree::string_path<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,struct boost::property_tree::id_translator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > > > &)
+receive: target status.
+Open auth file error.
+Can't get class description
+Symbolic link get error: 
+E:\Home\mtk14060\Workspace\AutoScript_V6_4.7\Project\WCP2_CleanRoom\DA\Download_Agent_Main\SP_Flashtool_V6\flash-lib-Chimaera\flash\x86_out\release\flash.pdb
+.?AUthread_data_base@detail@boost@@
+.?AUthread_exit_function_base@detail@boost@@
+.?AV_CancellationTokenRegistration@details@Concurrency@@
+.?AVCancellationTokenRegistration_TaskProc@details@Concurrency@@
+.?AV?$holder@V?$string_path@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@U?$id_translator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@property_tree@boost@@@property_tree@boost@@@any@boost@@
+.?AV?$string_path@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@U?$id_translator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@property_tree@boost@@@property_tree@boost@@
+.?AU?$token_finderF@U?$is_any_ofF@D@detail@algorithm@boost@@@detail@algorithm@boost@@
+Mediatek Inc
+Translation

@@ -1,0 +1,13 @@
+userId=<USER_ID>
+cUserId=<CUSER_ID>
+passToken=<PASS_TOKEN>
+serviceToken=<SERVICE_TOKEN>
+deviceId=<DEVICE_ID>
+passport_ph=<PASSPORT_PH>
+passport_slh=<PASSPORT_SLH>
+passportsecurity_ph=<PASSPORTSECURITY_PH>
+passportsecurity_slh=<PASSPORTSECURITY_SLH>
+JSESSIONID=<JSESSIONID>
+passInfo=login-end
+pass_ua=web
+uLocale=en_US

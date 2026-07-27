@@ -1,0 +1,132 @@
+name translation failed
+https
+You need to read the OpenSSL FAQ, http://www.openssl.org/support/faq.html
+bad get asn1 object call
+int_err_get (err.c)
+int_thread_get (err.c)
+authorityRevocationList
+postOfficeBox
+postalAddress
+postalCode
+Microsoft Smartcardlogin
+msSmartcardLogin
+ICC or token signature
+setAttr-Token-B0Prime
+setAttr-Token-EMV
+setAttr-TokenType
+setCext-TokenType
+setCext-TokenIdentifier
+merchant initiated auth
+setext-miAuth
+setct-AuthRevResTBEB
+setct-AuthRevResTBE
+setct-AuthRevReqTBE
+setct-CapTokenTBEX
+setct-CapTokenTBE
+setct-AuthTokenTBE
+setct-AuthResTBEX
+setct-AuthResTBE
+setct-AuthReqTBE
+setct-AuthRevResTBS
+setct-AuthRevResData
+setct-AuthRevReqTBS
+setct-CapTokenTBS
+setct-CapTokenData
+setct-AuthTokenTBS
+setct-AuthResTBSX
+setct-AuthResTBS
+setct-AuthReqTBS
+setct-CapTokenSeq
+setct-AuthRevResBaggage
+setct-AuthRevReqBaggage
+setct-AuthResBaggage
+setct-PANToken
+homePostalAddress
+documentAuthor
+id-aca-authenticationInfo
+id-regCtrl-authenticator
+id-regCtrl-regToken
+id-smime-aa-timeStampToken
+id-smime-ct-authData
+Authority Information Access
+authorityInfoAccess
+TLS Web Client Authentication
+clientAuth
+TLS Web Server Authentication
+serverAuth
+X509v3 Authority Key Identifier
+authorityKeyIdentifier
+challengePassword
+challenge
+%8sLast Update: 
+  Challenge String: %s
+unable to get certs public key
+unable to get CRL issuer certificate
+authority and issuer serial number mismatch
+authority and subject key identifier mismatch
+unable to get local issuer certificate
+unable to get certificate CRL
+unable to get issuer certificate
+unable to get issuer keyid
+unable to get issuer details
+V2I_AUTHORITY_KEYID
+V2I_AUTHORITY_INFO_ACCESS
+I2V_AUTHORITY_INFO_ACCESS
+AUTHORITY_INFO_ACCESS
+AUTHORITY_KEYID
+d.authenticatedData
+CMS_AuthenticatedData
+unauthAttrs
+authAttrs
+unauth_attr
+auth_attr
+PKCS12_AUTHSAFES
+authsafes
+PKCS12_unpack_authsafes
+%s %s HTTP/1.0
+unauthorized
+PARSE_HTTP_LINE1
+KRB5_AUTHENT
+KRB5_AUTHENTBODY
+authorization
+KRB5_AUTHDATA
+authenticator
+token present
+token not present
+no time stamp token
+TS_RESP_verify_token
+INT_TS_RESP_VERIFY_TOKEN
+token
+AUTHORITY_INFO_ACCESS_free
+AUTHORITY_INFO_ACCESS_it
+AUTHORITY_INFO_ACCESS_new
+AUTHORITY_KEYID_free
+AUTHORITY_KEYID_it
+AUTHORITY_KEYID_new
+KRB5_AUTHDATA_free
+KRB5_AUTHDATA_it
+KRB5_AUTHDATA_new
+KRB5_AUTHENTBODY_free
+KRB5_AUTHENTBODY_it
+KRB5_AUTHENTBODY_new
+KRB5_AUTHENT_free
+KRB5_AUTHENT_it
+KRB5_AUTHENT_new
+OCSP_REQ_CTX_http
+PKCS12_AUTHSAFES_it
+PKCS12_pack_authsafes
+TS_RESP_get_token
+X509_CRL_http_nbio
+X509_http_nbio
+d2i_AUTHORITY_INFO_ACCESS
+d2i_AUTHORITY_KEYID
+d2i_KRB5_AUTHDATA
+d2i_KRB5_AUTHENT
+d2i_KRB5_AUTHENTBODY
+i2d_AUTHORITY_INFO_ACCESS
+i2d_AUTHORITY_KEYID
+i2d_KRB5_AUTHDATA
+i2d_KRB5_AUTHENT
+i2d_KRB5_AUTHENTBODY
+The OpenSSL Project, http://www.openssl.org/
+Translation

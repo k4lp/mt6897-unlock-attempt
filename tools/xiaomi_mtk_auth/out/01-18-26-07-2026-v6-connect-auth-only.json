@@ -1,0 +1,12 @@
+{
+    "mode":  "v6-native-connect-auth-only",
+    "storage_access":  false,
+    "da_upload":  false,
+    "connect_result":  -1,
+    "challenge_length":  0,
+    "challenge_sha256":  "",
+    "response_length":  0,
+    "response_sha256":  "",
+    "callback_error":  "",
+    "last_error":  ""
+}

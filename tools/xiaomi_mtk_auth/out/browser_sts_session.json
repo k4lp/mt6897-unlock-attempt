@@ -1,0 +1,12 @@
+{
+  "ssecurity": "<SSECURITY>",
+  "service_token": "<SERVICE_TOKEN>",
+  "unlockApi_slh": "<UNLOCKAPI_SLH>",
+  "unlockApi_ph": "<UNLOCKAPI_PH>",
+  "user_id": "<USER_ID>",
+  "cookies": {
+    "userId": "<USER_ID>",
+    "serviceToken": "<SERVICE_TOKEN>",
+    "passToken": "<PASS_TOKEN>"
+  }
+}

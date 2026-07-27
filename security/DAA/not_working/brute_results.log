@@ -1,0 +1,156 @@
+03:06:29 DA blobs: 82  auth variants: 4  preloader=C:\UnlockPOCOX6Pro\tools\duchamp_kit\preloader_duchamp.bin
+03:06:29 Waiting for BROM (Vol Up+Down). Each fail may need re-plug.
+03:06:29 SLA dll present: C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\SLA_Challenge-0.dll
+03:06:29 SLA dll present: C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\SLA_Challenge-1.dll
+03:06:29 SLA dll present: C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\SLA_Challenge.dll
+03:06:29 SLA dll present: C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\SLA_Challenge1.dll
+03:06:29 [1] TRY da=DA_BR.bin (731044) auth=noauth
+03:07:11   => SLA_BLOCK rc=1
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      DeviceClass - USBError(5, 'Input/Output Error')
+03:07:11      Preloader - Bad sla challenge :(
+03:07:11      DAXML - [LIB]: [31mError on sending DA.[0m
+03:07:11      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:07:11 [2] TRY da=DA_BR.bin (731044) auth=auth_sv5.auth
+03:08:31   => DA_SEND_FAIL rc=1
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:08:31      DeviceClass - USBError(5, 'Input/Output Error')
+03:08:31      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:08:31      DAXML - [LIB]: [31mError on sending DA.[0m
+03:08:31      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:08:31 [3] TRY da=DA_BR.bin (731044) auth=new_auth_sv5.auth
+03:09:55   => DA_SEND_FAIL rc=1
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:09:55      DeviceClass - USBError(5, 'Input/Output Error')
+03:09:55      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:09:55      DAXML - [LIB]: [31mError on sending DA.[0m
+03:09:55      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:09:55 [4] TRY da=DA_BR.bin (731044) auth=old_auth_sv5.auth
+03:11:17   => DA_SEND_FAIL rc=1
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:11:17      DeviceClass - USBError(5, 'Input/Output Error')
+03:11:17      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:11:17      DAXML - [LIB]: [31mError on sending DA.[0m
+03:11:17      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:11:17 [5] TRY da=DA_EMERALD_BR_V14.0.5.0.bin (733364) auth=noauth
+03:12:48   => SLA_BLOCK rc=-1
+03:12:48      DAconfig - Using custom loader: C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\emerald\DA_EMERALD_BR_V14.0.5.0.bin
+03:12:48      Preloader - 	CPU:			MT6897(Dimensity 8300 Ultra)
+03:12:48      Preloader - 	SLA enabled:		True
+03:12:48      Preloader - 	Mem read auth:		True
+03:12:48      Preloader - 	Mem write auth:		True
+03:12:48      Preloader - [LIB]: [33mAuth file is required. Use --auth option.[0m
+03:12:48      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:12:48      Preloader - SLA required ...
+03:12:48 [6] TRY da=DA_EMERALD_BR_V14.0.5.0.bin (733364) auth=auth_sv5.auth
+03:13:21   => DA_SEND_FAIL rc=1
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:13:21      DeviceClass - USBError(5, 'Input/Output Error')
+03:13:21      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:13:21      DAXML - [LIB]: [31mError on sending DA.[0m
+03:13:21      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:13:21 [7] TRY da=DA_EMERALD_BR_V14.0.5.0.bin (733364) auth=new_auth_sv5.auth
+03:14:13   => DA_SEND_FAIL rc=1
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:14:13      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:13      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:14:13      DAXML - [LIB]: [31mError on sending DA.[0m
+03:14:13      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:14:13 [8] TRY da=DA_EMERALD_BR_V14.0.5.0.bin (733364) auth=old_auth_sv5.auth
+03:14:34   => DA_SEND_FAIL rc=1
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      DAconfig - [LIB]: [33mForced DA entry hw_code=0x1208 for device dacode=0x1203 (ignoring name/label mismatch)[0m
+03:14:34      DeviceClass - USBError(5, 'Input/Output Error')
+03:14:34      Preloader - [LIB]: [31mError on DA_Send cmd[0m
+03:14:34      DAXML - [LIB]: [31mError on sending DA.[0m
+03:14:34      DaHandler - [LIB]: [31mFailed to upload da.[0m
+03:14:34 [9] TRY da=DA_BR.bin (1194924) auth=noauth
+03:16:04   => SLA_BLOCK rc=-1
+03:16:04      DAconfig - Using custom loader: C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\eng_preloader\duchamp eng preloader\images\download_agent\DA_BR.bin
+03:16:04      Preloader - 	CPU:			MT6897(Dimensity 8300 Ultra)
+03:16:04      Preloader - 	SLA enabled:		True
+03:16:04      Preloader - 	Mem read auth:		True
+03:16:04      Preloader - 	Mem write auth:		True
+03:16:04      Preloader - [LIB]: [33mAuth file is required. Use --auth option.[0m
+03:16:04      Preloader - SLA required ...
+03:16:04 [10] TRY da=DA_BR.bin (1194924) auth=auth_sv5.auth
+03:17:35   => unknown rc=-1
+03:17:35      DAconfig - Using custom loader: C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\eng_preloader\duchamp eng preloader\images\download_agent\DA_BR.bin
+03:17:35      Preloader - [LIB]: [31mStatus: Handshake failed, retrying...[0m
+03:17:35      Preloader - [LIB]: [31mStatus: Handshake failed, retrying...[0m
+03:17:35 [11] TRY da=DA_BR.bin (1194924) auth=new_auth_sv5.auth
+03:19:05   => unknown rc=-1
+03:19:05      DAconfig - Using custom loader: C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\eng_preloader\duchamp eng preloader\images\download_agent\DA_BR.bin
+03:19:05      Preloader - [LIB]: [31mStatus: Handshake failed, retrying...[0m
+03:19:05      Preloader - [LIB]: [31mStatus: Handshake failed, retrying...[0m
+03:19:05 [12] TRY da=DA_BR.bin (1194924) auth=old_auth_sv5.auth
+03:20:36   => unknown rc=-1

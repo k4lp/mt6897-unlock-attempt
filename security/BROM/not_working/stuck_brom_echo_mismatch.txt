@@ -1,0 +1,1 @@
+﻿Echo mismatch 0xA0 vs expected 0x5F - device left in dead BROM USB state after prior session; needs full power-cycle re-entry into BROM before printgpt/DA.

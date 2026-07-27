@@ -1,0 +1,12 @@
+﻿{
+    "mode":  "v6-native-connect-auth-only",
+    "storage_access":  false,
+    "da_upload":  false,
+    "connect_result":  -1,
+    "challenge_length":  0,
+    "challenge_sha256":  "\u003cREDACTED\u003e",
+    "response_length":  0,
+    "response_sha256":  "",
+    "callback_error":  "DA_SLA_Challenge returned an empty response.",
+    "last_error":  "BROM_SCMD_SLA error. code 0x701E"
+}

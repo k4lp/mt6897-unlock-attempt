@@ -1,0 +1,4 @@
+sem_post
+sem_post_multiple
+http://mingw-w64.sourceforge.net/
+Translation

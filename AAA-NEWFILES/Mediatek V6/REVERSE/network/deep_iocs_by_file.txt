@@ -1,0 +1,224 @@
+================================================================================
+SPFlashToolV6.exe
+================================================================================
+/api/flash/
+/Api/V2/mtkfile/devices.xml
+application/x-www-form-urlencoded
+authFile
+AuthFile
+daFile
+DAFile
+get
+Get
+GET
+http://mcdat06.gcn.mediatek.inc:8083/api/flash/
+http://ns.adobe.com/xap/1.0/
+http://ns.adobe.com/xap/1.0/mm/
+http://ns.adobe.com/xap/1.0/sType/ResourceRef#
+http://www.w3.org/1999/02/22-rdf-syntax-ns#
+https://api.telegram.org/bot%1/getUpdates?offset=%2
+https://api.telegram.org/bot%1/sendMessage
+https://matauthtool.com/Api/V2/mtkfile/devices.xml
+https://t.me/ammargsm
+https://user.matauthtool.com/register.php
+https://xiaomiauth.net/apiv3/mtkengfile/
+https://xiaomiauth.org/serverstatus
+matauthtool
+mcdat06
+mediatek.inc
+mtkengfile
+POST
+post
+Post
+product
+xiaomiauth
+CTX[mtkengfile]:  Download No model selected perloader_stock _stock https://xiaomiauth.net/apiv3/mtkengfile/ .zip Invalid URL: Please select a model. ../SP_Flash_Tool_src_6.2136/UI/Src/DownloadWidget.cpp rsc exist rsc
+CTX[matauthtool]: /auth_sv5.auth lastAuthDir Authentication File (*.auth);;All Files(*.*) https://matauthtool.com/Api/V2/mtkfile/devices.xml QMenu {background-color: #ffffff; /* sets background of the menu */}QMenu::it
+CTX[mcdat06]: mm:ssZ test: datetimebegin: %s test: datetimeend: %s network timeout out http://mcdat06.gcn.mediatek.inc:8083/api/flash/ 1quit() 2timeout() 2finished() 2finished(QNetworkReply *) getFinished postFinis
+CTX[/api/flash]: s test: datetimeend: %s network timeout out http://mcdat06.gcn.mediatek.inc:8083/api/flash/ 1quit() 2timeout() 2finished() 2finished(QNetworkReply *) getFinished postFinished post yyyy-MM-ddTHH:mm:ssZ
+================================================================================
+auth.exe
+================================================================================
+Product
+ProductName
+================================================================================
+flash.dll
+================================================================================
+get
+Get
+Product
+ProductName
+SOC_ID
+soc_id
+================================================================================
+SLA_Challenge.dll
+================================================================================
+http://schemas.microsoft.com/SMI/2005/WindowsSettings
+Product
+ProductName
+================================================================================
+SLA_Challenge1.dll
+================================================================================
+http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+http://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+http://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://ocsp.digicert.com0\
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0X
+http://www.digicert.com/CPS0
+Product
+ProductName
+================================================================================
+account_auth.exe
+================================================================================
+/api/v1/flash/ahaFlash
+/api/v1/flash/applyBind
+/api/v1/flash/unbindPc
+/api/v1/mtk/flash/ahaFlash
+/api/v2/flash/userStatus
+/api/v2/nonce
+ahaFlash
+application/x-www-form-urlencoded
+applyBind
+Content-Type: application/x-www-form-urlencoded
+clie
+curl_easy
+get
+http://api.account.xiaomi.com/pass/usersCard
+http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+http://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+http://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://ocsp.digicert.com0\
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0X
+http://www.digicert.com/CPS0
+https://account.xiaomi.com/
+https://account.xiaomi.com/pass/forgetPassword?&_locale=en
+https://account.xiaomi.com/pass/forgetPassword?&_locale=zh_CN
+https://account.xiaomi.com/pass/getCode?icodeType?=login?
+https://account.xiaomi.com/pass/loginStep2
+https://account.xiaomi.com/pass/logout
+https://account.xiaomi.com/pass/register?&_locale=en
+https://account.xiaomi.com/pass/register?&_locale=zh_CN
+https://account.xiaomi.com/pass/serviceLogin
+https://account.xiaomi.com/pass/serviceLoginAuth2
+https://account.xiaomi.com/pass/user/login/region
+https://eu-unlock.update.intl.miui.com
+https://in-unlock.update.intl.miui.com
+https://ru-unlock.update.intl.miui.com
+https://unlock.update.intl.miui.com
+https://unlock.update.miui.com
+miui.com
+nonce
+POST
+post
+Post
+Product
+ProductName
+unbindPc
+unlockApi
+userStatus
+xiaomi.com
+CTX[ahaFlash]: cess bind fail :%d apply flashToken /api/v1/flash/unbindPc unbind /api/v1/flash/ahaFlash descCN request:%s /api/v1/mtk/flash/ahaFlash result HexStringToBytes Error, out = %s, output len = %d descEN ou
+CTX[applyBind]: /userStatus pcId clientVersion bindStatus certifiedUser shopPhone /api/v1/flash/applyBind shopAddress success bind fail :%d apply flashToken /api/v1/flash/unbindPc unbind /api/v1/flash/ahaFlash descCN
+CTX[nonce]: LoginAuth2 https://account.xiaomi.com/ ssecurity ; userId= Cookie: ick= EXPIRED nonce passToken= userId location userId= step1Token= notificationUrl invalid json:%s captchaUrl passToken region data ht
+CTX[userStatus]: s net err:%d url:%s invalid base64 %s /api/v2/nonce sign clientId /api/v2/flash/userStatus pcId clientVersion bindStatus certifiedUser shopPhone /api/v1/flash/applyBind shopAddress success bind fail :
+CTX[serviceLogin]: -Agent: device0 %02X Begin req:%s Finish req:%s https://account.xiaomi.com/pass/serviceLogin code &_json=true&passive=true&hidden=false ?sid= passport _sign user captCode callback ; deviceId= ?_json=t
+================================================================================
+LoginPro.exe
+================================================================================
+application/x-www-form-urlencoded
+Content-Type: application/x-www-form-urlencoded
+devi
+curl_easy
+get
+http://api.account.xiaomi.com/pass/usersCard
+http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+http://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+http://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://ocsp.digicert.com0\
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0X
+http://www.digicert.com/CPS0
+https://account.xiaomi.com/pass/serviceLogin?sid=unlockApi&json=false&passive=true&hidden=false&_locale=zh_CN&checkSafePhone=true
+https://account.xiaomi.com/pass/serviceLogin?sid=unlockApi&json=false&passive=true&hidden=false&_snsDefault=facebook&_locale=en&checkSafePhone=true
+https://account.xiaomi.com/pass/user/login/region
+miui.com
+post
+Post
+Product
+ProductName
+sid=unlockApi
+unlockApi
+xiaomi.com
+CTX[serviceLogin]: 1#IND 1#INF 1#QNAN @Qm6t @Gpa %D,3 AsLonginFram https://account.xiaomi.com/pass/serviceLogin?sid=unlockApi&json=false&passive=true&hidden=false&_locale=zh_CN&checkSafePhone=true https://account.xiaomi
+================================================================================
+libcurl.dll
+================================================================================
+application/x-www-form-urlencoded
+Content-Type header line!
+Failed sending PUT request
+Content-Type:
+Content-Length
+Connection
+Invalid TIME
+Content-Type: %s
+couldn't open file "%s"
+--%s--
+--%s
+Content-Type: application/x-www-form-urlencoded
+Fail
+Content-Type: multipart/form-data
+%s; boundary=%s
+--
+Content-Type: multipart/mixed; boundary=%s
+--%s
+Cont
+Content-Type: text/parameters
+Content-Type: applicat
+curl_easy
+get
+http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+http://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+http://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+http://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+http://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+http://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://curl.haxx.se/
+http://curl.haxx.se/docs/copyright.html
+http://curl.haxx.se/docs/http-cookies.html
+http://ocsp.digicert.com0\
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0X
+http://www.digicert.com/CPS0
+multipart/form-data
+nonce
+POST
+Product
+ProductName
+CTX[nonce]: -conf %s/%s %s %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x nonce=" realm=" algorithm= qop=" 00000001 AUTHENTICATE md5-sess %08x%08x%08x%08x username="%s",realm="%s",nonce="%s",cno

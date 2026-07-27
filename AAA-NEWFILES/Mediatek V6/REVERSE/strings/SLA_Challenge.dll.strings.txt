@@ -1,0 +1,9 @@
+Q sla'
+DA_SLA_Challenge
+DA_SLA_Challenge_END
+SLA_Feature_Config
+SLA_Challenge_MFC.dll
+Y^MTK,
+JSlAZ
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns="urn:schemas-microsoft-com:asm.v3"><windowsSettings><dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware></windowsSettings></application></assembly>
+Translation

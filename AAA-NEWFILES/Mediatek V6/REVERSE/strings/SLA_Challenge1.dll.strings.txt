@@ -1,0 +1,49 @@
+update_tool_type: MTK V5. challenge_in_len=%d
+SLA_Challenge.cpp
+update_tool_type: MTK V6. challenge_in_len=%d
+update_tool_type: QCOM. challenge_in_len=%d
+Start account_auth.exe failed
+StartLoginProcess
+\Xiaomi
+\account_auth
+\MTK.Log
+SLA_Challenge
+SLA_Challenge input lenght %d
+mtk SLA_Challenge lenght = %d token HEX:
+DA_SLA_Challenge len=%d in HEX:
+DA_SLA_Challenge
+DA_SLA_Challenge in DEC:
+DA_SLA_Challenge input lenght %d
+DA_SLA_Challenge_End pp_challenge_out = %d
+DA_SLA_Challenge_END
+SLA_ChallengeEx
+mtk SLA_ChallengeEx token %s
+SLA_Challenge_End pp_challenge_out = %d
+SLA_Challenge_END
+SLA_Feature_Config is called
+SLA_Feature_Config
+SLA_Challenge_End
+D:\jenkins\build\workspace\miflash_git\out\Release\bin\SLA_Challenge.pdb
+SLA_Challenge.dll
+_SLA_ChallengeEx@24
+_SLA_Challenge_End@8
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0 
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+account_auth.exe
+MI_LOGIN_EVENT
+Xiaomi.Inc
+Translation
+SLA_Chal.dll

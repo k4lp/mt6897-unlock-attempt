@@ -1,0 +1,103 @@
+C:\mtkclient\mtkclient\Loader\MTK_DA_V5.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_DA_V5_v2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_DA_V5.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_TecnoInfinix.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_5.2228.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_5.2136.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_CRYPTO20.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\SamDa.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_19.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_OLLA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_3.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_ANT.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_5.1824.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_CRYPTO20_2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_2.bin
+C:\mtkclient\mtkclient\Loader\MTK_DA_V6.bin
+C:\mtkclient\mtkclient\Loader\MTK_AllInOne_DA_iot.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_DA_V5_Iot.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_DA_V6.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_CRYPTO20_398885.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_39885.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_M6763_393798.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_M6763_33001.bin
+C:\UnlockPOCOX6Pro\tools\duchamp_kit\DA_duchamp_OS1.0.8.0.bin
+C:\UnlockPOCOX6Pro\tools\duchamp_kit\DA_DUCHAMP_OS1.0.12.0.bin
+C:\UnlockPOCOX6Pro\security\DAA\working\candidates\DA_DUCHAMP_OS1.0.12.0.bin
+C:\UnlockPOCOX6Pro\security\DAA\working\candidates\DA_BR_eng.bin
+C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\eng_preloader\duchamp eng preloader\images\download_agent\DA_BR.bin
+C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\DA_duchamp_OS1.0.8.0.bin
+C:\UnlockPOCOX6Pro\firmware\stock\duchamp_da_materials\DA_DUCHAMP_OS1.0.12.0.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\xiaomi_9_DA_6765_6785_6768_6873_6885_6853.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_513994.bin
+C:\mtkclient\mtkclient\Loader\MTK_AllInOne_DA_mt6590.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_INF3.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\emerald\DA_emerald_OS1.0.3.0.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\emerald\DA_EMERALD_BR_V14.0.5.0.bin
+C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\extracted_files\download_agent\DA_BR.bin
+C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\downloaded_file\download_agent\DA_BR.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\Tecno_ID58_DA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_SP_MZU.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_INF2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_458956.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_INF.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_HUAWEI.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_39629.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_HUA_2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_HUA3.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_HUA2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_HUA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_MZ.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\mt6768\spark_MTK_AllInOne_DA_mt6768_sign.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\moon\DA_MOON_OS1.0.6.0.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\lake\lake_MTK_AllInOne_DA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gold\DA_gold_14.x_OS1.0.8.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gold\DA_GOLD_V14.0.3.0.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gold\DA_GOLD_OS1.0.12.0.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gale\gale_MTK_AllInOne_DA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gale\DA_gale_V14.0.5.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\gale\DA_gale_OS1.0.2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\flare\flare_MTK_AllInOne_DA_mt6768_sign.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\XIAOMI\blue\MTK_AllInOne_DA_a3_blue.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\oppo_2_MTK_AllInOne_DA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\OPPO_2_MTK_AllInOne_DA_1.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_LAVA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_IRIS.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_COM.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_393798.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA180320.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_QM.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_1848_PTB29.138.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_SP2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_QM.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_NOK.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_LEN.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_IJ.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_6737m_98736_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA_6580_98737_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\MTK_AllInOne_DA2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_WAT.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_TaichiB.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_SM.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_NAM.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_MICRO.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_LENOVO.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_LAVA.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_CRYPTO20_K10a40.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_CRYPTO20_478045.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_CRYPTO20_33001.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_CRYPTO20_2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_ANDY4_1652.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_6737m_98736_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_6580_98737_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_398885.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_3300100.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_33001.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_2.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_SWSEC_1640_3310.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_6737m_98736_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_PL_6580_98737_71604.bin
+C:\UnlockPOCOX6Pro\tools\Preloader-Auth-DA-Files-BFT\Preloader Auth DA\GENERIC\DA_330010000.bin

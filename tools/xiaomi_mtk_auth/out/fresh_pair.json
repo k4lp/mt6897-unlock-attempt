@@ -1,0 +1,16 @@
+{
+  "user_id": "<USER_ID>",
+  "ssecurity": "<SSECURITY>",
+  "service_token": "<SERVICE_TOKEN>",
+  "pass_token": "<PASS_TOKEN>",
+  "login_meta": {
+    "ssecurity": "<SSECURITY>",
+    "passToken": "<PASS_TOKEN>",
+    "userId": "<USER_ID>",
+    "cUserId": "<CUSER_ID>",
+    "psecurity": "<PSECURITY>",
+    "location": "https://unlock.update.miui.com/sts?d=<DEVICE_ID>&auth=<STS_AUTH>&nonce=<STS_NONCE>&_ssign=<STS_SSIGN>&p_ur=IN&p_idc=India",
+    "securityStatus": 0,
+    "result": "ok"
+  }
+}

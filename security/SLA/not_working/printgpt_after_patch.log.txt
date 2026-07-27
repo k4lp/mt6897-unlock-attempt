@@ -1,0 +1,120 @@
+﻿Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+
+Port - Hint:
+
+Power off the phone before connecting.
+For brom mode, press and hold vol up, vol dwn, or all hw buttons and connect usb.
+For preloader mode, don't press any hw button and connect usb.
+If it is already connected and on, hold power for 10 seconds to reset.
+
+
+Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+.Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+.Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+.Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+.Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 3 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 4 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 5 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port - Handshake failed after retries
+.Port
+Port - [LIB]: Handshake attempt 1 failed: Echo mismatch: got array('B', [160]), expected 5f
+Port
+Port - [LIB]: Handshake attempt 2 failed: Echo mismatch: got array('B', [160]), expected 5f
+

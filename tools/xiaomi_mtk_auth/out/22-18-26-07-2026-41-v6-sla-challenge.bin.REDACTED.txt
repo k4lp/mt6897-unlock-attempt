@@ -1,0 +1,7 @@
+# REDACTED — personal SLA token
+# Do not store live device SLA challenge bytes in this repo.
+#
+# <SLA_TOKEN_48_BYTES>
+#
+# Original artifact was a 48-byte BROM SLA challenge (device identity + nonce).
+# Full byte sequence removed per privacy request.

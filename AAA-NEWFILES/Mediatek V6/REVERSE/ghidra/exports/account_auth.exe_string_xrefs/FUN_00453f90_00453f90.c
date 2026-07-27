@@ -1,0 +1,56 @@
+// PROGRAM: account_auth.exe
+// FUNCTION: FUN_00453f90 @ 00453f90
+// REFERENCED STRINGS:
+//   joinedStr = %s
+
+
+void __thiscall FUN_00453f90(void *this,int param_1,int *param_2)
+
+{
+  undefined4 *puVar1;
+  uint *local_54;
+  uint *local_50;
+  undefined4 local_4c;
+  void *local_48 [5];
+  uint local_34;
+  void *local_30 [5];
+  uint local_1c;
+  uint local_18;
+  void *local_10;
+  undefined1 *puStack_c;
+  undefined4 local_8;
+  
+  local_8 = 0xffffffff;
+  puStack_c = &LAB_004c1a78;
+  local_10 = ExceptionList;
+  local_18 = DAT_004f6920 ^ (uint)&stack0xfffffffc;
+  ExceptionList = &local_10;
+  FUN_00418410((undefined1 *)local_30,0x4df46c);
+  local_8 = 0;
+  FUN_00448900(&local_54,param_2);
+  local_8._0_1_ = 1;
+  puVar1 = (undefined4 *)FUN_00447d40((uint *)local_48,&local_54,'\0');
+  local_8._0_1_ = 2;
+  FUN_004026b0(local_30,puVar1,0,0xffffffff);
+  local_8 = CONCAT31(local_8._1_3_,1);
+  if (0xf < local_34) {
+    FID_conflict__free(local_48[0]);
+  }
+  FUN_0043cd10(0x40,"joinedStr = %s");
+  FUN_004581a0(this,local_30);
+  if (local_54 != (uint *)0x0) {
+    FUN_00449400(local_54,local_50);
+    FID_conflict__free(local_54);
+    local_54 = (uint *)0x0;
+    local_50 = (uint *)0x0;
+    local_4c = 0;
+  }
+  if (0xf < local_1c) {
+    FID_conflict__free(local_30[0]);
+  }
+  ExceptionList = local_10;
+  FUN_0049558e(local_18 ^ (uint)&stack0xfffffffc);
+  return;
+}
+
+

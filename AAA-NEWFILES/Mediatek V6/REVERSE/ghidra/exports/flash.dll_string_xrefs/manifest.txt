@@ -1,0 +1,10 @@
+PROGRAM=flash.dll
+IMAGE_BASE=10000000
+MATCHED_FUNCTIONS=1
+UNMATCHED_STRINGS=0
+
+FUNCTION FUN_10009a40 @ 10009a40
+  STRING brom.arg.signature_offset
+  STRING brom.arg.signature_length
+
+UNMATCHED:

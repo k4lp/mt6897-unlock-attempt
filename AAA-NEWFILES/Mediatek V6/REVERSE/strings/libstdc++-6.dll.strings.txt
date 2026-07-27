@@ -1,0 +1,1 @@
+not enough space for format expansion (Please submit full bug report at https://gcc.gnu.org/bugs/):

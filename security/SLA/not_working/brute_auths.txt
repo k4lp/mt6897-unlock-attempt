@@ -1,0 +1,4 @@
+C:\UnlockPOCOX6Pro\AAA-NEWFILES\Mediatek V6\auth_sv5.auth
+C:\UnlockPOCOX6Pro\security\SLA\working\candidates\auth_sv5.auth
+C:\UnlockPOCOX6Pro\security\SLA\working\candidates\new_auth_sv5.auth
+C:\UnlockPOCOX6Pro\security\SLA\working\candidates\old_auth_sv5.auth

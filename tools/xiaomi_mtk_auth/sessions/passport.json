@@ -1,0 +1,37 @@
+{
+  "user_id": "<USER_ID>",
+  "pass_token": "<PASS_TOKEN>",
+  "service_token": "<SERVICE_TOKEN>",
+  "ssecurity": "<SSECURITY>",
+  "psecurity": "<PSECURITY>",
+  "cookies": {
+    "userId": "<USER_ID>",
+    "serviceToken": "<SERVICE_TOKEN>",
+    "passToken": "<PASS_TOKEN>",
+    "unlockApi_slh": "<UNLOCKAPI_SLH>",
+    "unlockApi_ph": "<UNLOCKAPI_PH>"
+  },
+  "unlockApi_slh": "<UNLOCKAPI_SLH>",
+  "unlockApi_ph": "<UNLOCKAPI_PH>",
+  "region": "cn",
+  "source": "probe_sts_ss_pair",
+  "login_meta": {
+    "notificationUrl": "",
+    "ssecurity": "<SSECURITY>",
+    "code": 0,
+    "passToken": "<PASS_TOKEN>",
+    "description": "ok",
+    "securityStatus": 0,
+    "nonce": 0,
+    "userId": "<USER_ID>",
+    "cUserId": "<CUSER_ID>",
+    "result": "ok",
+    "psecurity": "<PSECURITY>",
+    "miDemo": 0,
+    "captchaUrl": null,
+    "location": "https://unlock.update.miui.com/sts?d=<DEVICE_ID>&auth=<STS_AUTH>&nonce=<STS_NONCE>&_ssign=<STS_SSIGN>&p_ur=IN&p_idc=India",
+    "pwd": 1,
+    "child": 0,
+    "desc": "ok"
+  }
+}

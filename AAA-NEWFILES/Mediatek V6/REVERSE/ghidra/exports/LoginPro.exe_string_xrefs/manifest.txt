@@ -1,0 +1,30 @@
+PROGRAM=LoginPro.exe
+IMAGE_BASE=00400000
+MATCHED_FUNCTIONS=8
+UNMATCHED_STRINGS=0
+
+FUNCTION FUN_004016f0 @ 004016f0
+  STRING https://account.xiaomi.com/pass/serviceLogin?sid=unlockApi&json=false&passive=true&hidden=false&_locale=zh_CN&checkSafePhone=true
+  STRING https://account.xiaomi.com/pass/serviceLogin?sid=unlockApi&json=false&passive=true&hidden=false&_snsDefault=facebook&_locale=en&checkSafePhone=true
+FUNCTION FUN_00403d30 @ 00403d30
+  STRING \\.\Pipe\loginpro
+FUNCTION FUN_00429a50 @ 00429a50
+  STRING clientId:MITUNES
+  STRING Content-Type: application/x-www-form-urlencoded
+FUNCTION FUN_00438460 @ 00438460
+  STRING passToken
+FUNCTION FUN_0042a820 @ 0042a820
+  STRING Cookie: passToken=
+  STRING https://account.xiaomi.com/pass/user/login/region
+FUNCTION FUN_0042afa0 @ 0042afa0
+  STRING http://api.account.xiaomi.com/pass/usersCard
+FUNCTION FUN_00437df0 @ 00437df0
+  STRING unlock.update.miui.com/sts
+  STRING //account.xiaomi.com/pass/serviceLogin
+  STRING //logout.account.xiaomi.com/pass/logout
+FUNCTION FUN_00437ff0 @ 00437ff0
+  STRING //logout.account.xiaomi.com/pass/logout
+  STRING //logout.account.xiaomi.com/logout
+  STRING account.xiaomi.com
+
+UNMATCHED:

@@ -1,0 +1,170 @@
+BindDialog::OnRightsAuthed
+CheckFrame::OnQueryAuthSignature
+CheckFrame::OnRightsAuthed
+ConfirmDialog::OnRightsAuthed
+login_mgr_thread
+login_mgr.cpp
+LoginMgr::LoginByPasstoken
+LoginMgr::Login
+LoginMgr::RefreshVerifyCode
+https://account.xiaomi.com/pass/getCode?icodeType?=login?
+LoginMgr::StartWebLogin
+token
+IDS_LOGIN_13
+IDS_LOGIN_14
+IDS_LOGIN_15
+mi_login_ui.cpp
+MiLoginUI::OnAccountLoggedInFail
+IDS_LOGIN_8
+IDS_LOGIN_16
+IDS_LOGIN_17
+IDS_LOGIN_18
+IDS_LOGIN_19
+IDS_LOGIN_86
+IDS_LOGIN_20
+IDS_LOGIN_21
+MiLoginUI::OnAccountLoggedOut
+MiLoginUI::OnRefreshVerifyCodeResult
+MiLoginUI::OnAccountLoggedIn
+mtkFlash
+sla_challenge_service
+account_auth receive token:
+Base64Encode token:%s
+QueryAuthSignature code = %d,result_data = %s, msg = %s
+QueryAuthSignature raw result_data = %s
+SLA_Challenge start LoopWrite sign_len = %d, sign_data = %s
+SLA_Challenge LoopWrite end
+token lenght=%d:%s
+token dec lenght=%d:%s
+MessageLoop::PostTask
+AuthenticAMD
+in Json::Value::duplicateStringValue(): Failed to allocate string value buffer
+in Json::Value::setComment(): Comments must start with /
+in Json::Value::asCString(): requires stringValue
+in Json::Value::operator[](ArrayIndex): requires arrayValue
+in Json::Value::operator[](int index): index cannot be negative
+in Json::Value::clear(): requires complex value
+in Json::Value::resize(): requires arrayValue
+in Json::Value::resolveReference(): requires objectValue
+in Json::Value::operator[](char const*)const: requires objectValue
+in Json::Value::operator[](ArrayIndex)const: requires arrayValue
+in Json::Value::operator[](int index) const: index cannot be negative
+in Json::Value::getMemberNames(), value must be objectValue
+A valid JSON document must be either an array or an object value.
+Unable to parse token length
+expecting another \u token to begin the second half of a unicode surrogate pair
+https://account.xiaomi.com/pass/serviceLogin
+&_json=true&passive=true&hidden=false
+?_json=true
+https://account.xiaomi.com/pass/serviceLoginAuth2
+https://account.xiaomi.com/
+passToken=
+step1Token=
+invalid json:%s
+passToken
+https://account.xiaomi.com/pass/user/login/region
+Cookie: passToken=
+https://account.xiaomi.com/pass/loginStep2
+Cookie: step1Token =
+https://unlock.update.miui.com
+https://account.xiaomi.com/pass/logout
+https://ru-unlock.update.intl.miui.com
+https://in-unlock.update.intl.miui.com
+https://eu-unlock.update.intl.miui.com
+https://unlock.update.intl.miui.com
+serviceToken=
+json_value[S] = %d
+MiAccount::ParseServiceAuthResponse
+http://api.account.xiaomi.com/pass/usersCard
+https://
+User-Agent: XiaomiPCSuite
+Cookie: serviceToken=
+http://
+/api/v2/nonce
+/api/v2/flash/userStatus
+/api/v1/flash/applyBind
+flashToken
+/api/v1/flash/unbindPc
+/api/v1/flash/ahaFlash
+/api/v1/mtk/flash/ahaFlash
+Begin login %s
+End login %s
+Fail to login %s
+D:\jenkins\build\workspace\miflash_git\out\Release\bin\account_auth.pdb
+account_auth.exe
+PostQuitMessage
+PostMessageW
+PostQueuedCompletionStatus
+TranslateMessage
+.?AVITranslateAccelerator@DuiLib@@
+.?AU?$BindState@V?$RunnableAdapter@P8BindDialog@@AEXW4PCBindtatus@MTKAuthServerApi@@H@Z@internal@base@@$$A6AXPAVBindDialog@@W4PCBindtatus@MTKAuthServerApi@@H@Z$$A6AX01H@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8CheckFrame@@AEXW4PCBindtatus@MTKAuthServerApi@@H@Z@internal@base@@$$A6AXPAVCheckFrame@@W4PCBindtatus@MTKAuthServerApi@@H@Z$$A6AX01H@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8CheckMgr@@AEXABUUserDetails@MTKAuthServerApi@@@Z@internal@base@@$$A6AXPAVCheckMgr@@ABUUserDetails@MTKAuthServerApi@@@Z$$A6AX0U56@@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8ConfirmDialog@@AEXW4PCBindtatus@MTKAuthServerApi@@H@Z@internal@base@@$$A6AXPAVConfirmDialog@@W4PCBindtatus@MTKAuthServerApi@@H@Z$$A6AX01H@Z@internal@base@@
+.?AV?$RefCountedThreadSafe@VLoginMgr@@U?$DefaultRefCountedThreadSafeTraits@VLoginMgr@@@base@@@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8LoginMgr@@AEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@000@Z@internal@base@@$$A6AXPAVLoginMgr@@ABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@111@Z$$A6AX0V56@222@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8LoginMgr@@AEXXZ@internal@base@@$$A6AXPAVLoginMgr@@@Z$$A6AX0@Z@internal@base@@
+.?AVLoginMgr@@
+.?AU?$BindState@V?$RunnableAdapter@P8LoginMgr@@AEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0@Z@internal@base@@$$A6AXPAVLoginMgr@@ABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@1@Z$$A6AX0V56@2@Z@internal@base@@
+.?AV?$RefCountedThreadSafe@VMiLoginUI@@U?$DefaultRefCountedThreadSafeTraits@VMiLoginUI@@@base@@@base@@
+.?AVListener@LoginMgr@@
+.?AU?$BindState@V?$RunnableAdapter@P8MiLoginUI@@AEXV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z@internal@base@@$$A6AXPAVMiLoginUI@@V?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z$$A6AX01@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8MiLoginUI@@AEXW4LOGIN_ERR_CODE@@@Z@internal@base@@$$A6AXPAVMiLoginUI@@W4LOGIN_ERR_CODE@@@Z$$A6AX01@Z@internal@base@@
+.?AU?$BindState@V?$RunnableAdapter@P8MiLoginUI@@AEXXZ@internal@base@@$$A6AXPAVMiLoginUI@@@Z$$A6AX0@Z@internal@base@@
+.?AVMiLoginUI@@
+.?AVStyledWriter@Json@@
+.?AVWriter@Json@@
+      <assemblyIdentity type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='x86' publicKeyToken='6595b64144ccf1df' language='*' />
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0 
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+@MI_LOGIN_EVENT
+login with passtoken
+should login with verify code
+Login success and get user detail
+Fail to get user detail information.
+nlogin with password
+Login
+LoginStep2
+n\\.\Pipe\loginpro
+missing userid in json
+missing token in json
+missing userIcon in json
+missing devid in json
+missing nick in json
+login_btn
+auto_login_checkbox
+auto_login_btn
+account.auto.login
+account_auth
+account_auth_en
+\LoginPro.exe
+https://account.xiaomi.com/pass/register?&_locale=zh_CN
+https://account.xiaomi.com/pass/register?&_locale=en
+https://account.xiaomi.com/pass/forgetPassword?&_locale=zh_CN
+https://account.xiaomi.com/pass/forgetPassword?&_locale=en
+mi_login_ui
+oops !! cannot get app data dir
+Xiaomi
+http post error code[curl]:%d
+aaccount need login first
+%d hour(s) passed for unlock service token
+\VarFileInfo\Translation
+Xiaomi.Inc
+Xiaomi Account UI
+Translation
+About account_auth
+account_auth, Version 1.0
+ACCOUNT_AUTH

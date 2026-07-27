@@ -1,0 +1,8 @@
+{
+    "timestamp":  "2026-07-26T17:18:41.411727+05:30",
+    "mode":  "brom_sla_original_misign",
+    "is_brom":  true,
+    "da_upload_allowed":  false,
+    "storage_access_allowed":  false,
+    "error":  "BROM rejected SLA command"
+}

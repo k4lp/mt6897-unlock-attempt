@@ -1,0 +1,145 @@
+POST %s HTTP/1.0
+%8sLast Update: 
+  Challenge String: %s
+challenge
+https
+authAttrs
+unauthAttrs
+CMS_AuthenticatedData
+d.authenticatedData
+name translation failed
+bad get asn1 object call
+int_err_get (err.c)
+int_thread_get (err.c)
+authenticator
+KRB5_AUTHDATA
+authorization
+KRB5_AUTHENTBODY
+KRB5_AUTHENT
+challengePassword
+authorityKeyIdentifier
+X509v3 Authority Key Identifier
+serverAuth
+TLS Web Server Authentication
+clientAuth
+TLS Web Client Authentication
+authorityInfoAccess
+Authority Information Access
+id-smime-ct-authData
+id-smime-aa-timeStampToken
+id-regCtrl-regToken
+id-regCtrl-authenticator
+id-aca-authenticationInfo
+documentAuthor
+homePostalAddress
+setct-PANToken
+setct-AuthResBaggage
+setct-AuthRevReqBaggage
+setct-AuthRevResBaggage
+setct-CapTokenSeq
+setct-AuthReqTBS
+setct-AuthResTBS
+setct-AuthResTBSX
+setct-AuthTokenTBS
+setct-CapTokenData
+setct-CapTokenTBS
+setct-AuthRevReqTBS
+setct-AuthRevResData
+setct-AuthRevResTBS
+setct-AuthReqTBE
+setct-AuthResTBE
+setct-AuthResTBEX
+setct-AuthTokenTBE
+setct-CapTokenTBE
+setct-CapTokenTBEX
+setct-AuthRevReqTBE
+setct-AuthRevResTBE
+setct-AuthRevResTBEB
+setext-miAuth
+merchant initiated auth
+setCext-TokenIdentifier
+setCext-TokenType
+setAttr-TokenType
+setAttr-Token-EMV
+setAttr-Token-B0Prime
+ICC or token signature
+msSmartcardLogin
+Microsoft Smartcardlogin
+postalCode
+postalAddress
+postOfficeBox
+authorityRevocationList
+PARSE_HTTP_LINE1
+unauthorized
+authsafes
+PKCS12_AUTHSAFES
+PKCS12_unpack_authsafes
+auth_attr
+unauth_attr
+You need to read the OpenSSL FAQ, http://www.openssl.org/support/faq.html
+signature has problems, re-make with post SSLeay045
+token
+INT_TS_RESP_VERIFY_TOKEN
+TS_RESP_verify_token
+no time stamp token
+token not present
+token present
+I2V_AUTHORITY_INFO_ACCESS
+V2I_AUTHORITY_INFO_ACCESS
+V2I_AUTHORITY_KEYID
+unable to get issuer details
+unable to get issuer keyid
+AUTHORITY_KEYID
+AUTHORITY_INFO_ACCESS
+unable to get certs public key
+unable to get issuer certificate
+unable to get certificate CRL
+unable to get local issuer certificate
+authority and subject key identifier mismatch
+authority and issuer serial number mismatch
+unable to get CRL issuer certificate
+AUTHORITY_INFO_ACCESS_free
+AUTHORITY_INFO_ACCESS_it
+AUTHORITY_INFO_ACCESS_new
+AUTHORITY_KEYID_free
+AUTHORITY_KEYID_it
+AUTHORITY_KEYID_new
+KRB5_AUTHDATA_free
+KRB5_AUTHDATA_it
+KRB5_AUTHDATA_new
+KRB5_AUTHENTBODY_free
+KRB5_AUTHENTBODY_it
+KRB5_AUTHENTBODY_new
+KRB5_AUTHENT_free
+KRB5_AUTHENT_it
+KRB5_AUTHENT_new
+PKCS12_AUTHSAFES_it
+PKCS12_pack_authsafes
+TS_RESP_get_token
+d2i_AUTHORITY_INFO_ACCESS
+d2i_AUTHORITY_KEYID
+d2i_KRB5_AUTHDATA
+d2i_KRB5_AUTHENT
+d2i_KRB5_AUTHENTBODY
+i2d_AUTHORITY_INFO_ACCESS
+i2d_AUTHORITY_KEYID
+i2d_KRB5_AUTHDATA
+i2d_KRB5_AUTHENT
+i2d_KRB5_AUTHENTBODY
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0 
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0>
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+The OpenSSL Project, http://www.openssl.org/
+Translation

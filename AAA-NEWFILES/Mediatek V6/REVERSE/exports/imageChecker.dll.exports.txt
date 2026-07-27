@@ -1,0 +1,2 @@
+flashtool_images_checker_label
+flashtool_images_checker_verify

@@ -1,0 +1,43 @@
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 2, +22s)
+session up at +22s
+
+########## 1 - baseline ##########
+hw_code: True
+
+########## 2 - write gate: is auth checked before or after bounds ##########
+WRITE32 valid-ish aligned @0x02004000 len 4   status=1d04
+WRITE32 address zero @0x00000000 len 4   status=1d02
+WRITE32 misaligned @0x00000002 len 4   status=1d01
+WRITE32 top of space @0xfffffff0 len 4   status=706b
+WRITE16 valid-ish aligned @0x02004000 len 2   status=1d04
+WRITE16 address zero @0x00000000 len 2   status=1d02
+WRITE16 misaligned @0x00000002 len 2   status=1d02
+WRITE16 top of space @0xfffffff0 len 2   status=1d02
+
+########## 3 - 0xC8 cache control by address ##########
+0xC8 @0x00000000  arg_echo=00000000  payload=-
+0xC8 @0x02004000  arg_echo=02004000  payload=-
+0xC8 @0x02005e80  arg_echo=02005e80  payload=-
+
+########## 4 - 0xC7 PWR_WRITE16, zeros, blind ##########
+0xC7 @0x02004000 = 0x0000  addr_echo=02004000  val_echo=0000  payload=-
+   stopped: 0xC7 @0x2004000 killed the pipe
+
+!! 0xC7 @0x2004000: recovering (release, 32s silence)
+waiting up to 40 min for a power cycle (0e8d:0003)
+device on the bus (poll 5, +32s)
+session up at +32s
+   session back
+0xC7 @0x00000000 = 0x0000  addr_echo=00000000  val_echo=0000  payload=-
+
+########## 5 - survival and state ##########
+pipe alive: True
+READ32 0x02000000: status=1d08
+ME_ID: length=16 body=16 trailer=0000
+0xDA mode0 @0: status=0000 data=00000000000000000000000000000000 tr=0000
+mode3 marker write: trailer=0000
+mode2 read-back: status=0000 data=a55ac33c  WROTE
+
+summary: {"c8": [{"addr": "0x0", "arg_echo": "00000000", "payload": ""}, {"addr": "0x2004000", "arg_echo": "02004000", "payload": ""}, {"addr": "0x2005e80", "arg_echo": "02005e80", "payload": ""}], "pwr_write": [{"addr": "0x2004000", "value": 0, "addr_echo": "02004000", "val_echo": "0000", "payload": ""}, {"addr": "0x0", "value": 0, "addr_echo": "00000000", "val_echo": "0000", "payload": ""}], "recoveries": [{"after": "0xC7 @0x2004000", "ok": true}], "alive_final": true, "read32_final": "1d08", "me_id_after": {"length": 16, "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"}, "mode0_after": {"status": "0000", 
+result: p33_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-133506-p33_writes.log

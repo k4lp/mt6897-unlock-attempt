@@ -1,0 +1,55 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+waiting for 0e8d:0003 ...
+  device not present (attempt 2)
+waiting for 0e8d:0003 ...
+session up (attempt 3)
+
+########## PHASE 1 - read-only harvest ##########
+brom_version: 1 bytes: 05
+bl_ver: 1 bytes: fe
+hw_code: 4 bytes: 12030000
+hw_sw_ver: 8 bytes: 8a00ca0000000000
+pl_cap: 1 bytes: fb
+target_config: 6 bytes: 000000e70000
+me_id: announced length 16
+me_id: 16 bytes: xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+me_id text:
+T.u......`...n2.
+me_id trailer: 0000
+soc_id: announced length 32
+soc_id: 32 bytes: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6
+soc_id text:
+=O.[.;..B..N.Q.f.];......2=D....
+soc_id trailer: 0000
+brom_log_dd: announced length 69
+brom_log_dd: 69 bytes: 0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d
+brom_log_dd text:
+..F0: 102B 0000..F7: 0000 0000..V0: 0000 0000 [0001]..DC: 0000 0000..
+brom_log_df: announced length 0
+
+### 0xE8 - undocumented, mtkclient says it returns the 0x100A00 cert
+0xE8 attempt 0: 0 bytes: 
+0xE8 attempt 0 blob: 0 bytes: 
+  echo mismatch sent=e8 got=
+0xE8 attempt 1: no echo
+  echo mismatch sent=e8 got=
+0xE8 attempt 2: no echo
+
+### undocumented 0xE4 / 0xE5 / 0xE6 / 0xE9 / 0xEA
+  echo mismatch sent=e4 got=
+cmd 0xe4: no echo
+  echo mismatch sent=e6 got=e8
+cmd 0xe6: no echo
+cmd 0xe9: 0 bytes: 
+cmd 0xea: 2 bytes: 7090
+cmd 0xe5 (with dword): 2 bytes: 7054
+
+########## PHASE 2 - memory gate map ##########
+0xDA mode0 0x00000000                      status=0000 (0x0) data=00000000000000000000000000000000
+0xDA mode0 0x00000004                      status=1d1c (0x1d1c) data=
+0xDA mode0 0x00000010                      status=1d1a (0x1d1a) data=
+0xDA mode0 0x00000020                      status=1d1a (0x1d1a) data=
+0xDA mode0 0x00000100                      status=1d1a (0x1d1a) data=
+aborted: USBError(5, 'Input/Output Error')
+result: p13_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-123642-p13_sweep2.log

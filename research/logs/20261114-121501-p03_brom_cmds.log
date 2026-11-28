@@ -1,0 +1,11 @@
+device open
+claimed interface 1
+
+## BROM handshake (A0 0A 50 05)
+handshake ok after 4 tries
+
+## identity / version commands
+GET_BL_VER(0xFE): 0 bytes: 
+GET_BL_VER(0xFE) ascii: 
+  echo mismatch sent=ff got=05
+GET_VERSION(0xFF): no echo

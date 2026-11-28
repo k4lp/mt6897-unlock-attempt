@@ -1,0 +1,33 @@
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+handshake refused; quiet until the device is replugged
+wedged device left the bus - a fresh one can be used
+device on the bus (poll 14, +73s)
+session up at +73s
+
+########## A - baseline ##########
+hw_code: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+########## B - READ32 with lengths that cannot be satisfied ##########
+READ32 @0x02000000 len 0x00000000  status=1d09
+READ32 @0x02000000 len 0x00000001  status=1d08
+READ32 @0x02000000 len 0x00000002  status=1d08
+READ32 @0x02000000 len 0x00001000  status=1d0a
+READ32 @0x02000000 len 0x40000000  status=1d19
+READ32 @0x02000000 len 0xffffffff  status=1d19
+
+########## C - 0xE2 SEND_AUTH length ladder ##########
+0xE2 len 0x00000000  rlen=00000000  status=7016
+0xE2 len 0x00000001  rlen=00000001  status=1d0c
+0xE2 len 0x00000100  rlen=00000100  status=1d0c
+0xE2 len 0x00001000  rlen=00001000  status=1d0c
+0xE2 len 0x40000000  rlen=40000000  status=1d0c
+0xE2 len 0xffffffff  rlen=ffffffff  status=1d0c
+
+########## D - final state ##########
+pipe alive at end: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+summary: {"e2": [{"sent_len": "0x0", "rlen": "00000000", "status": "7016"}, {"sent_len": "0x1", "rlen": "00000001", "status": "1d0c"}, {"sent_len": "0x100", "rlen": "00000100", "status": "1d0c"}, {"sent_len": "0x1000", "rlen": "00001000", "status": "1d0c"}, {"sent_len": "0x40000000", "rlen": "40000000", "status": "1d0c"}, {"sent_len": "0xffffffff", "rlen": "ffffffff", "status": "1d0c"}], "alive_final": true}
+result: p32_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-134032-p32_lengths.log

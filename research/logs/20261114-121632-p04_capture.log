@@ -1,0 +1,18 @@
+device open
+
+## unsolicited stream right after the handshake
+handshake ok
+unsolicited: <empty>
+
+## BROM_DEBUGLOG(0xDD)
+handshake FAILED, skip
+
+## GET_BROM_LOG_NEW(0xDF)
+handshake FAILED, skip
+
+## GET_ME_ID(0xE1)
+handshake FAILED, skip
+
+## GET_SOC_ID(0xE7)
+handshake FAILED, skip
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-121632-p04_capture.log

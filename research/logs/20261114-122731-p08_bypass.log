@@ -1,0 +1,51 @@
+session up (attempt 1)
+
+########## PHASE A - baseline ##########
+--- memory probe [baseline] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+
+########## PHASE B - initbrom bypass ##########
+applying KamakiriPl.initbrom() (8-byte SET_LINE_CODING overflow)
+  ctrl(0x22) error: USBError(5, 'Input/Output Error')
+  ctrl(0x21) error: USBError(5, 'Input/Output Error')
+  GET_LINE_CODING after overflow: None
+  ctrl(0x20) error: USBError(5, 'Input/Output Error')
+  ctrl(0x23) error: USBError(5, 'Input/Output Error')
+  ctrl(0x22) error: USBError(5, 'Input/Output Error')
+  ctrl(0x22) error: USBError(5, 'Input/Output Error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+handshake usb error USBError(None, 'Other error')
+waiting for 0e8d:0003 ...

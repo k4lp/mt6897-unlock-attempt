@@ -1,0 +1,40 @@
+session up (attempt 1)
+
+########## 1 - identity, full framing ##########
+hw_code            4/4 bytes: 12030000
+hw_sw_ver          8/8 bytes: 8a00ca0000000000
+target_config      6/6 bytes: 000000e70000
+pl_cap             0/8 bytes: 
+me_id              length=16 body=16 bytes trailer=0000
+                   xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+                   T.u......`...n2.
+soc_id             length=32 body=32 bytes trailer=0000
+                   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6
+                   =O.[.;..B..N.Q.f.];......2=D....
+
+########## 2 - 0xDF first, then 0xDD ##########
+log_df_first       length=69 body=69 bytes trailer=0000
+                   0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d
+                   ..F0: 102B 0000..F7: 0000 0000..V0: 0000 0000 [0001]..DC: 0000 0000..
+log_dd_second      length=0 body=0 bytes trailer=NONE
+                   
+sync check hw_code: 12030000 (echo ok=True)
+
+########## 3 - standard descriptors (EP0, GET_DESCRIPTOR) ##########
+device   got 18 bytes, bLength=18: 12011001020000408d0e0300000100000001
+config   got 67 bytes, bLength=9: 09024300020100800009040000010202010105240010010424020f052406000105240103010705830340000109040100020a0000020705810200020007050102000200
+string0  got 4 bytes, bLength=4: 04030904
+         text: 'Љ'  extra beyond bLength: none
+string1  got 38 bytes, bLength=38: 260363006f006d006d005f0069006600260364006100740061005f0069006600805e02000000
+         text: 'comm_if̦data_if庀\x02\x00'  extra beyond bLength: none
+string2  got 38 bytes, bLength=38: 260364006100740061005f0069006600805e020000000000605e020000000000291121000403
+         text: 'data_if庀\x02\x00\x00幠\x02\x00\x00ᄩ!̄'  extra beyond bLength: none
+string3  USBError: [Errno 5] Input/Output Error
+string4  USBError: [Errno 5] Input/Output Error
+string5  USBError: [Errno 5] Input/Output Error
+sync check hw_code: 12030000 (echo ok=True)
+
+########## 4 - one 0xC6 read attempt (framing unknown, so last) ##########
+0xC6 bare: 0 bytes after echo: 
+0xC6 + u16 0: 2 bytes: 0000
+result: p26_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-130727-p26_readonly.log

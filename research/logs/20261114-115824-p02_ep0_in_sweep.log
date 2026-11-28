@@ -1,0 +1,54 @@
+waiting for 0e8d:0003 ...
+rt=0x80 req=0x00 -> got 2: 0000
+rt=0x80 req=0x08 -> got 1: 01
+rt=0x80 req=0x0a -> got 1: 00
+-- rt=0x80 done (answered so far 3, stalls 249)
+rt=0x81 req=0x00 -> got 2: 0000
+rt=0x81 req=0x08 -> got 1: 01
+rt=0x81 req=0x0a -> got 1: 00
+-- rt=0x81 done (answered so far 6, stalls 498)
+rt=0x82 req=0x00 -> got 2: 0000
+rt=0x82 req=0x08 -> got 1: 01
+rt=0x82 req=0x0a -> got 1: 00
+-- rt=0x82 done (answered so far 9, stalls 747)
+rt=0x83 req=0x08 -> got 1: 01
+rt=0x83 req=0x0a -> got 1: 00
+-- rt=0x83 done (answered so far 11, stalls 997)
+-- rt=0xa0 done (answered so far 11, stalls 1253)
+rt=0xa1 req=0x20 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x21 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x22 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x23 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x24 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x25 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x26 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x27 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x28 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x29 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2a -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2b -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2c -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2d -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2e -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x2f -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x30 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x31 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x32 -> USBTimeoutError:10060:Operation timed out
+rt=0xa1 req=0x33 -> USBTimeoutError:10060:Operation timed out
+-- rt=0xa1 done (answered so far 11, stalls 1489)
+-- rt=0xa2 done (answered so far 11, stalls 1745)
+-- rt=0xa3 done (answered so far 11, stalls 2001)
+-- rt=0xc0 done (answered so far 11, stalls 2257)
+-- rt=0xc1 done (answered so far 11, stalls 2513)
+-- rt=0xc2 done (answered so far 11, stalls 2769)
+-- rt=0xc3 done (answered so far 11, stalls 3025)
+-- rt=0xe0 done (answered so far 11, stalls 3281)
+-- rt=0xe1 done (answered so far 11, stalls 3537)
+
+## string descriptor index 0..255 (len 0xFF)
+
+## config descriptor index 0..255 (len 0xFFFF)
+
+## GET_DESCRIPTOR via interface/endpoint recipients
+final GET_LINE_CODING -> USBError:5:Input/Output Error
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-115824-p02_ep0_in_sweep.log

@@ -1,0 +1,46 @@
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+
+########## A - baseline ##########
+hw_code: True
+ME_ID length=16 body=xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+
+########## B - 0xE2 len 1, payload sent this time ##########
+0xE2 len 0x1 cold          rlen=00000001 status=0000
+                           accepted - sending 1 zero bytes
+                           crc=0000 status2=8005
+
+########## C - READ32 length bands ##########
+READ32 @0x02000000 len 0x0000000  status=1d09
+READ32 @0x02000000 len 0x0000001  status=1d08
+READ32 @0x02000000 len 0x0000002  status=1d08
+READ32 @0x02000000 len 0x0000003  status=1d08
+READ32 @0x02000000 len 0x0000004  status=1d08
+READ32 @0x02000000 len 0x0000008  status=1d08
+READ32 @0x02000000 len 0x0000010  status=1d08
+READ32 @0x02000000 len 0x0000020  status=1d08
+READ32 @0x02000000 len 0x0000040  status=1d08
+READ32 @0x02000000 len 0x0000080  status=1d08
+READ32 @0x02000000 len 0x0000100  status=1d08
+READ32 @0x02000000 len 0x0000200  status=1d08
+READ32 @0x02000000 len 0x0000400  status=1d0a
+READ32 @0x02000000 len 0x0000800  status=1d0a
+READ32 @0x02000000 len 0x0000fff  status=1d0a
+READ32 @0x02000000 len 0x0001000  status=1d0a
+READ32 @0x02000000 len 0x0001001  status=1d0a
+READ32 @0x02000000 len 0x0002000  status=1d0a
+READ32 @0x02000000 len 0x0004000  status=1d0a
+READ32 @0x02000000 len 0x0010000  status=1d0a
+READ32 @0x02000000 len 0x40000000  status=1d19
+READ32 @0x02000000 len 0xffffffff  status=1d19
+
+########## D - 0xE2 len 1 again, after the erroring reads ##########
+0xE2 len 0x1 after 1d19 reads rlen=00000001 status=1d0c
+
+########## E - gate re-check ##########
+pipe alive: True
+READ32 @0x02000000 len 0x0000001  status=1d08
+
+summary: {"me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff", "e2": [{"len": "0x1", "tag": "cold", "rlen": "00000001", "status": "0000", "crc": "0000", "status2": "8005"}, {"len": "0x1", "tag": "after 1d19 reads", "rlen": "00000001", "status": "1d0c"}], "alive_final": true}
+result: p36_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-134730-p36_auth_state.log

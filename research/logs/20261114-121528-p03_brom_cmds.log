@@ -1,0 +1,77 @@
+device open
+claimed interface 1
+
+## CDC state (as mtkclient does before the handshake)
+line coding + control line state sent
+
+## BROM handshake (A0 0A 50 05)
+handshake ok after 4 tries
+
+## identity / version commands
+GET_BL_VER(0xFE): 0 bytes: 
+GET_BL_VER(0xFE) ascii: 
+  echo mismatch sent=ff got=05
+GET_VERSION(0xFF): no echo
+GET_HW_CODE(0xFD): 2 bytes: 1203
+GET_HW_CODE(0xFD) ascii: ..
+  drainGET_HW_CODE(0xFD): 2 bytes: 0000
+GET_HW_SW_VER(0xFC): 2 bytes: 8a00
+GET_HW_SW_VER(0xFC) ascii: ..
+  drainGET_HW_SW_VER(0xFC): 2 bytes: ca00
+  echo mismatch sent=fb got=0000
+GET_PL_CAP(0xFB): no echo
+  drainGET_PL_CAP(0xFB): 2 bytes: 0000
+  echo mismatch sent=d8 got=fb
+GET_TARGET_CONFIG(0xD8): no echo
+  drainGET_TARGET_CONFIG(0xD8): 1 bytes: d8
+
+## debug log commands
+  echo mismatch sent=dd got=000000e7
+BROM_DEBUGLOG(0xDD): no echo
+  drainBROM_DEBUGLOG(0xDD): 2 bytes: 0000
+  echo mismatch sent=df got=dd
+GET_BROM_LOG_NEW(0xDF): no echo
+  drainGET_BROM_LOG_NEW(0xDF): 4 bytes: 00000045
+
+## identifier commands (GET_BL_VER first, as mtkclient does)
+  echo mismatch sent=fe got=0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a20303030302030…
+GET_ME_ID(0xE1): preamble no echo
+  drainGET_ME_ID(0xE1): 1 bytes: df
+  write failed: USBTimeoutError(10060, 'Operation timed out')
+GET_SOC_ID(0xE7): preamble no echo
+  drainGET_SOC_ID(0xE7): 4 bytes: 00000000
+
+## undetermined command echo probes
+  write failed: USBTimeoutError(10060, 'Operation timed out')
+cmd 0xe4: no echo
+  drain: 2 bytes: 0000
+  write failed: USBTimeoutError(10060, 'Operation timed out')
+cmd 0xe5: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0xe6: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0xe8: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0xfa: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0x70: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0x71: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0x72: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0x80: no echo
+  write failed: USBError(5, 'Input/Output Error')
+cmd 0x88: no echo
+
+## BROM register/memory read (0xDA, mode 0 = read)
+  write failed: USBError(5, 'Input/Output Error')
+0xDA: no echo
+  write failed: USBError(5, 'Input/Output Error')
+0xDA: no echo
+  write failed: USBError(5, 'Input/Output Error')
+0xDA: no echo
+
+## final sanity: GET_HW_CODE again
+  write failed: USBError(5, 'Input/Output Error')
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-121528-p03_brom_cmds.log

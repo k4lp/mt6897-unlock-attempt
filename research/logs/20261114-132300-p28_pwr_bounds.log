@@ -1,0 +1,72 @@
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+
+########## 0 - sanity ##########
+hw_code: 12030000
+
+########## 1 - 0xDA mode 2: where does the buffer end ##########
+m2 @0x0020 len 0x04  status=0000 data=00000000
+m2 @0x0024 len 0x04  status=0000 data=00000000
+m2 @0x0028 len 0x04  status=0000 data=00000000
+m2 @0x002c len 0x04  status=1d1a data=- (1d1a = offset out of range)
+    -> buffer ends between 0x28+4 and 0x2c
+
+########## 1b - length ceiling at offset 0 ##########
+m2 @0x0000 len 0x24  status=0000 data=000000000000000000000000000000000000000000000000000000000000000000000000
+m2 @0x0000 len 0x28  status=0000 data=00000000000000000000000000000000000000000000000000000000000000000000000000000000
+m2 @0x0000 len 0x2c  status=0000 data=0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+m2 @0x0000 len 0x30  status=1d1b data=- (1d1b = length too large)
+    -> ceiling sits between 0x2c and 0x30
+
+########## 1c - is the ceiling per-offset or global ##########
+m2 @0x0020 len 0x10  status=1d1c data=-
+m2 @0x0024 len 0x0c  status=1d1c data=-
+m2 @0x0010 len 0x30  status=1d1b data=- (1d1b = length too large)
+
+########## 2 - PWR block, 0xC4 init first, sync-guarded ##########
+
+-- 0xC4 PWR_INIT bare
+   echo: c4
+   payload after 0 arg bytes: 0 bytes: -
+   pipe after: alive
+
+-- 0xC6 PWR_READ16 + u32 @0x00000000
+   echo: c6
+   arg 00000000 -> 00000000
+   payload after 4 arg bytes: 0 bytes: -
+   pipe after: alive
+
+-- 0xC6 PWR_READ16 + u32 @0x02005E80
+   echo: c6
+   arg 02005e80 -> 02005e80
+   payload after 4 arg bytes: 0 bytes: -
+   pipe after: alive
+
+-- 0xC6 PWR_READ16 + u16 0x0000
+   echo: c6
+   arg 0000 -> 0000
+   payload after 2 arg bytes: 0 bytes: -
+   pipe after: alive
+
+-- 0xC6 PWR_READ16 + 6 zero bytes
+   echo: c6
+   arg 000000000000 -> 000000000000
+   payload after 6 arg bytes: 0 bytes: -
+   pipe after: alive
+
+-- 0xC5 PWR_DEINIT bare
+   echo: c5
+   payload after 0 arg bytes: 0 bytes: -
+   pipe after: alive
+
+########## 3 - 0xC8 cache control, one shot (blocked by target config) ##########
+   echo: c8
+   arg 00000000 -> 00000000
+   payload: 0 bytes: -
+
+########## 4 - final state ##########
+aborted: USBError(5, 'Input/Output Error')
+
+all of it: {"alive_start": true, "trailers": ["@0x20/0x4:0000", "@0x24/0x4:0000", "@0x28/0x4:0000", "@0x0/0x24:0000", "@0x0/0x28:0000", "@0x0/0x2c:0000"], "bounds": [{"addr": "0x20", "len": "0x4", "status": "0000", "data": "00000000"}, {"addr": "0x24", "len": "0x4", "status": "0000", "data": "00000000"}, {"addr": "0x28", "len": "0x4", "status": "0000", "data": "00000000"}, {"addr": "0x2c", "len": "0x4", "sta
+result: p28_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-132300-p28_pwr_bounds.log

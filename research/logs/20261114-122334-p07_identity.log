@@ -1,0 +1,42 @@
+session up (attempt 1)
+GET_VERSION(0xFF) -> 05  (0xFF echo would mean preloader)
+GET_BL_VER(0xFE) -> fe  (0xFE = BROM, anything else = preloader version)
+GET_HW_CODE raw 12030000
+  hw_code=0x1203 status=0x0000
+GET_HW_SW_VER raw 8a00ca0000000000
+  hw_subcode=0x8a00 hw_ver=0xca00 sw_ver=0x0000 status=0x0000
+GET_TARGET_CONFIG raw 000000e70000
+  target_config=0xe7 status=0x0000
+    SBC                 True
+    SLA                 True
+    DAA                 True
+    EPP                 False
+    ROOT_CERT_REQUIRED  False
+    MEM_READ_AUTH       True
+    MEM_WRITE_AUTH      True
+    CMD_C8_BLOCKED      True
+me_id length field 00000010 -> 16
+  me_id = xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff status=0000
+soc_id length field 00000020 -> 32
+  soc_id = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6 status=0000
+GET_PL_CAP(0xFB) raw (echo+payload) fb
+BROM_DEBUGLOG length field 00000045 -> 69
+  69 bytes:
+
+
+F0: 102B 0000
+
+F7: 0000 0000
+
+V0: 0000 0000 [0001]
+
+DC: 0000 0000
+
+
+READ32 0x08000000 addr_echo=True count_echo=True status=1d08
+  leftover 
+still in sync after READ32: True
+GET_BROM_LOG_NEW length field 00000000 -> 0
+  trailer 0000
+  pipe alive after 0xDF: True
+result: p07_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-122334-p07_identity.log

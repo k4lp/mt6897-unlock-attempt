@@ -1,0 +1,39 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+session up (attempt 2)
+
+########## BEFORE ##########
+[before] hw_code: 12030000
+[before] READ32 0x02000000: status=1d08 data=
+[before] 0xDA mode0 @0: status=0000 data=00000000000000000000000000000000
+[before] 0xDA mode2 @0 (cache): status=0000 data=00000000
+me_id: length 16
+me_id: 16 bytes: xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+me_id: trailer 0000
+soc_id: length 32
+soc_id: 32 bytes: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6
+soc_id: trailer 0000
+brom_log: length 69
+brom_log: 69 bytes: 0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a20303030302030…
+brom_log: trailer 
+
+########## 0xF0 ZEROIZATION ##########
+  0xF0 written
+  echo: f0
+  response: 0 bytes: 
+
+########## AFTER ##########
+pipe alive after 0xF0: True
+[after] hw_code: 12030000
+[after] READ32 0x02000000: status=1d08 data=
+[after] 0xDA mode0 @0: status=0000 data=00000000000000000000000000000000
+[after] 0xDA mode2 @0 (cache): status=0000 data=00000000
+me_id: length 16
+me_id: 16 bytes: xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+me_id: trailer 0000
+soc_id: length 32
+soc_id: 32 bytes: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6
+soc_id: trailer 0000
+brom_log: length 0
+brom_log: trailer 
+result: p21_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-125416-p21_zeroize.log

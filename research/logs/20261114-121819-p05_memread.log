@@ -1,0 +1,24 @@
+## 0xDA read, address 0x0, length 0x40 (BROM ROM base)
+0xDA cmd echo ok=True got=da
+0xDA arg 0x0 echo ok=True got=00000000
+0xDA arg 0x0 echo ok=True got=00000000
+0xDA arg 0x40 echo ok=True got=00000040
+0xDA mode=0 addr=0x0 len=0x40 status: 2 bytes
+0xDA mode=0 addr=0x0 len=0x40 status hex : 1d1b
+0xDA mode=0 addr=0x0 len=0x40 status ascii: ..
+
+## 0xDA read, address 0x02000000, length 0x40 (SRAM)
+0xDA cmd echo ok=True got=da
+0xDA arg 0x0 echo ok=True got=00000000
+0xDA arg 0x2000000 echo ok=True got=02000000
+0xDA arg 0x40 echo ok=True got=00000040
+0xDA mode=0 addr=0x2000000 len=0x40 status: 2 bytes
+0xDA mode=0 addr=0x2000000 len=0x40 status hex : 1d1a
+0xDA mode=0 addr=0x2000000 len=0x40 status ascii: ..
+
+## 0xD1 READ32 at 0x0, 4 dwords
+no session
+
+## 0xD1 READ32 at 0x02000000, 4 dwords
+no session
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-121819-p05_memread.log

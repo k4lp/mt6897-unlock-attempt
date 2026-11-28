@@ -1,0 +1,66 @@
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+
+########## 0 - sanity ##########
+hw_code answer: True
+
+########## 1 - 0xC2 OLD_SLA_GET_RN ##########
+
+-- 0xC2 bare
+   echo: c2
+   payload: 0 bytes: -
+   pipe after: alive
+
+-- 0xC2 + u32 0x00000000
+   echo: c2
+   arg 00000000 -> 00000000
+   payload: 0 bytes: -
+   pipe after: alive
+
+-- 0xC2 + u32 0x00000001
+   echo: c2
+   arg 00000001 -> 00000001
+   payload: 0 bytes: -
+   pipe after: alive
+
+-- 0xC2 + u32 0x00000010
+   echo: c2
+   arg 00000010 -> 00000010
+   payload: 0 bytes: -
+   pipe after: alive
+
+########## 2 - 0xC0 OLD_SLA_SEND_AUTH (no payload) ##########
+
+-- 0xC0 bare
+   echo: c0
+   payload: 0 bytes: -
+   pipe after: alive
+
+-- 0xC0 + u32 0
+   echo: c0
+   arg 00000000 -> 00000000
+   payload: 0 bytes: -
+   pipe after: alive
+
+########## 3 - 0xE9 / 0xEA verification handlers, bare ##########
+
+-- 0xE9 bare
+   echo: e9
+   payload: 0 bytes: -
+   pipe after: DEAD
+
+-- 0xEA bare
+   echo: ea
+   payload: 0 bytes: -
+   pipe after: alive
+
+########## 4 - gate re-check ##########
+READ32 0x02000000: status=1d08
+0xDA mode0 @0 len 0x10: status=0000 data=00000000000000000000000000000000 trailer=0000
+
+########## 5 - final state ##########
+pipe alive at end: True
+
+all of it: {"alive_start": true, "steps": [{"label": "0xC2 bare", "echo": "c2", "payload": "", "alive_after": true}, {"label": "0xC2 + u32 0x00000000", "echo": "c2", "arg": "00000000", "arg_back": "00000000", "payload": "", "alive_after": true}, {"label": "0xC2 + u32 0x00000001", "echo": "c2", "arg": "00000001", "arg_back": "00000001", "payload": "", "alive_after": true}, {"label": "0xC2 + u32 0x00000010", "
+result: p29_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-132313-p29_old_sla.log

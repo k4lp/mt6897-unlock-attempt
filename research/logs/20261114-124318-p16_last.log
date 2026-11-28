@@ -1,0 +1,58 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+session up (attempt 2)
+
+########## 1 - command sweep ##########
+cmd 0xbf: 1 bytes: bf text=.
+cmd 0xd9: 1 bytes: d9 text=.
+cmd 0xfa: 1 bytes: fa text=.
+cmd 0xfb: 1 bytes: fb text=.
+cmd 0xfc: 9 bytes: fc8a00ca0000000000 text=.........
+cmd 0xfe: 1 bytes: fe text=.
+cmd 0x72: 1 bytes: 72 text=r
+cmd 0x80: 1 bytes: 80 text=.
+cmd 0x88: 1 bytes: 88 text=.
+cmd 0xb0: 1 bytes: b0 text=.
+cmd 0xb1: 1 bytes: b1 text=.
+cmd 0xb3: 1 bytes: b3 text=.
+cmd 0xb9: 1 bytes: b9 text=.
+cmd 0xba: 1 bytes: ba text=.
+cmd 0xc0: 1 bytes: c0 text=.
+cmd 0xc1: 1 bytes: c1 text=.
+cmd 0xc2: 1 bytes: c2 text=.
+cmd 0xc3: 1 bytes: c3 text=.
+cmd 0xc4: 1 bytes: c4 text=.
+cmd 0xc5: 1 bytes: c5 text=.
+cmd 0xc6: 1 bytes: c6 text=.
+cmd 0xc7: 1 bytes: c7 text=.
+cmd 0xc8: 1 bytes: c8 text=.
+cmd 0xdf: 64 bytes: df000000450a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a2030 text=....E
+
+F0: 102B 0000
+
+F7: 0000 0000
+
+V0: 0000 0000 [0001]
+
+DC: 0
+cmd 0xe4: 15 bytes: 30303020303030300a0d0000e4703a text=000 0000
+
+...p:
+cmd 0xe6: 3 bytes: e67054 text=.pT
+cmd 0xe9: 1 bytes: e9 text=.
+cmd 0xea: 3 bytes: ea7090 text=.p.
+
+########## 2 - SLA challenge (read only) ##########
+SLA status: 7017
+SLA status value: 0x7017
+
+########## 3 - 0xE8 (last: it stalls the endpoint) ##########
+0xE8 addr_100a00: 4 bytes: 700f0000
+0xE8 bare: 0 bytes: 
+
+########## 4 - memory gate ##########
+  echo mismatch sent=da got=
+0xDA: no echo
+  echo mismatch sent=fd got=
+final pipe alive: False
+result: p16_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124318-p16_last.log

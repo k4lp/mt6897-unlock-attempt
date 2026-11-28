@@ -1,0 +1,152 @@
+device open
+
+## GET_LINE_CODING (A1 21) with growing wLength
+len=0x0007 -> got 7: 00c20100000008
+len=0x0008 -> got 7: 00c20100000008
+len=0x0009 -> got 7: 00c20100000008
+len=0x000c -> got 7: 00c20100000008
+len=0x0010 -> got 7: 00c20100000008
+len=0x0020 -> got 7: 00c20100000008
+len=0x0040 -> got 7: 00c20100000008
+len=0x0041 -> got 7: 00c20100000008
+len=0x0080 -> got 7: 00c20100000008
+len=0x00ff -> got 7: 00c20100000008
+len=0x0100 -> got 7: 00c20100000008
+len=0x0200 -> got 7: 00c20100000008
+len=0x0400 -> got 7: 00c20100000008
+len=0x1000 -> got 7: 00c20100000008
+len=0xffff -> got 7: 00c20100000008
+
+## GET_LINE_CODING wValue/wIndex variants (len 7)
+val=0x0 idx=0x1 -> USBError:5:Input/Output Error
+val=0x0 idx=0x2 -> USBError:5:Input/Output Error
+val=0x0 idx=0xff -> USBError:22:Invalid parameter
+val=0x1 idx=0x0 -> 00c20100000008
+val=0xffff idx=0x0 -> 00c20100000008
+val=0x0 idx=0xffff -> USBError:22:Invalid parameter
+
+## GET_DESCRIPTOR types 0..0x30, index 0, len 0x400
+type=0x00 -> USBError:5:Input/Output Error
+type=0x01 -> got 18: 12011001020000408d0e0300000100000001
+type=0x02 -> got 67: 09024300020100800009040000010202010105240010010424020f052406000105240103010705830340000109040100020a0000020705810200020007050102000200
+type=0x03 -> got 4: 04030904
+type=0x04 -> USBError:5:Input/Output Error
+type=0x05 -> USBError:5:Input/Output Error
+type=0x06 -> USBError:5:Input/Output Error
+type=0x07 -> USBError:5:Input/Output Error
+type=0x08 -> USBError:5:Input/Output Error
+type=0x09 -> USBError:5:Input/Output Error
+type=0x0a -> USBError:5:Input/Output Error
+type=0x0b -> USBError:5:Input/Output Error
+type=0x0c -> USBError:5:Input/Output Error
+type=0x0d -> USBError:5:Input/Output Error
+type=0x0e -> USBError:5:Input/Output Error
+type=0x0f -> USBError:5:Input/Output Error
+type=0x10 -> USBError:5:Input/Output Error
+type=0x11 -> USBError:5:Input/Output Error
+type=0x12 -> USBError:5:Input/Output Error
+type=0x13 -> USBError:5:Input/Output Error
+type=0x14 -> USBError:5:Input/Output Error
+type=0x15 -> USBError:5:Input/Output Error
+type=0x16 -> USBError:5:Input/Output Error
+type=0x17 -> USBError:5:Input/Output Error
+type=0x18 -> USBError:5:Input/Output Error
+type=0x19 -> USBError:5:Input/Output Error
+type=0x1a -> USBError:5:Input/Output Error
+type=0x1b -> USBError:5:Input/Output Error
+type=0x1c -> USBError:5:Input/Output Error
+type=0x1d -> USBError:5:Input/Output Error
+type=0x1e -> USBError:5:Input/Output Error
+type=0x1f -> USBError:5:Input/Output Error
+type=0x20 -> USBError:5:Input/Output Error
+type=0x21 -> USBError:5:Input/Output Error
+type=0x22 -> USBError:5:Input/Output Error
+type=0x23 -> USBError:5:Input/Output Error
+type=0x24 -> USBError:5:Input/Output Error
+type=0x25 -> USBError:5:Input/Output Error
+type=0x26 -> USBError:5:Input/Output Error
+type=0x27 -> USBError:5:Input/Output Error
+type=0x28 -> USBError:5:Input/Output Error
+type=0x29 -> USBError:5:Input/Output Error
+type=0x2a -> USBError:5:Input/Output Error
+type=0x2b -> USBError:5:Input/Output Error
+type=0x2c -> USBError:5:Input/Output Error
+type=0x2d -> USBError:5:Input/Output Error
+type=0x2e -> USBError:5:Input/Output Error
+type=0x2f -> USBError:5:Input/Output Error
+type=0x30 -> USBError:5:Input/Output Error
+
+## GET_DESCRIPTOR config/string index sweep, len 0xFFFF
+type=1 idx=0x00 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x01 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x02 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x03 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x04 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x05 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x06 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x07 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x7f lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0x80 lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0xee lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=1 idx=0xff lang=0x0 -> got 18: 12011001020000408d0e0300000100000001
+type=2 idx=0x00 lang=0x0 -> got 67: 09024300020100800009040000010202010105240010010424020f052406000105240103010705830340000109040100020a0000020705810200020007050102000200
+type=3 idx=0x00 lang=0x0 -> got 4: 04030904
+type=3 idx=0x00 lang=0x409 -> got 4: 04030904
+type=3 idx=0x01 lang=0x0 -> got 38: 260363006f006d006d005f0069006600260364006100740061005f0069006600805e02000000
+type=3 idx=0x01 lang=0x409 -> got 38: 260363006f006d006d005f0069006600260364006100740061005f0069006600805e02000000
+type=3 idx=0x02 lang=0x0 -> got 38: 260364006100740061005f0069006600805e020000000000605e020000000000291121000403
+type=3 idx=0x02 lang=0x409 -> got 38: 260364006100740061005f0069006600805e020000000000605e020000000000291121000403
+
+## Standard GET_STATUS / GET_CONFIGURATION / GET_INTERFACE with long lengths
+GET_STATUS dev len=0x2 -> got 2: 0000
+GET_STATUS dev len=0x40 -> got 2: 0000
+GET_STATUS dev len=0x400 -> got 2: 0000
+GET_STATUS if len=0x2 -> got 2: 0000
+GET_STATUS if len=0x40 -> got 2: 0000
+GET_STATUS if len=0x400 -> got 2: 0000
+GET_STATUS ep len=0x2 -> got 2: 0000
+GET_STATUS ep len=0x40 -> got 2: 0000
+GET_STATUS ep len=0x400 -> got 2: 0000
+GET_CONFIGURATION len=0x2 -> got 1: 01
+GET_CONFIGURATION len=0x40 -> got 1: 01
+GET_CONFIGURATION len=0x400 -> got 1: 01
+GET_INTERFACE len=0x2 -> got 1: 00
+GET_INTERFACE len=0x40 -> got 1: 00
+GET_INTERFACE len=0x400 -> got 1: 00
+
+## Full IN sweep: bmRequestType x bRequest, wLength 0x40 (answers only)
+rt=0x80 req=0x00 -> got 2: 0000
+rt=0x80 req=0x01 -> USBError:5:Input/Output Error
+rt=0x80 req=0x02 -> USBError:5:Input/Output Error
+rt=0x80 req=0x03 -> USBError:5:Input/Output Error
+rt=0x80 req=0x04 -> USBError:5:Input/Output Error
+rt=0x80 req=0x05 -> USBError:5:Input/Output Error
+rt=0x80 req=0x07 -> USBError:5:Input/Output Error
+rt=0x80 req=0x08 -> got 1: 01
+rt=0x80 req=0x09 -> USBTimeoutError:10060:Operation timed out
+rt=0x80 req=0x0a -> got 1: 00
+rt=0x80 req=0x0b -> USBTimeoutError:10060:Operation timed out
+rt=0x80 req=0x0c -> USBError:5:Input/Output Error
+rt=0x80 req=0x0d -> USBError:5:Input/Output Error
+rt=0x80 req=0x0e -> USBError:5:Input/Output Error
+rt=0x80 req=0x0f -> USBError:5:Input/Output Error
+rt=0x80 req=0x10 -> USBError:5:Input/Output Error
+rt=0x80 req=0x11 -> USBError:5:Input/Output Error
+rt=0x80 req=0x12 -> USBError:5:Input/Output Error
+rt=0x80 req=0x13 -> USBError:5:Input/Output Error
+rt=0x80 req=0x14 -> USBError:5:Input/Output Error
+rt=0x80 req=0x15 -> USBError:5:Input/Output Error
+rt=0x80 req=0x16 -> USBError:5:Input/Output Error
+rt=0x80 req=0x17 -> USBError:5:Input/Output Error
+rt=0x80 req=0x18 -> USBError:5:Input/Output Error
+rt=0x80 req=0x19 -> USBError:5:Input/Output Error
+rt=0x80 req=0x1a -> USBError:5:Input/Output Error
+rt=0x80 req=0x1b -> USBError:5:Input/Output Error
+rt=0x80 req=0x1c -> USBError:5:Input/Output Error
+rt=0x80 req=0x1d -> USBError:5:Input/Output Error
+rt=0x80 req=0x1e -> USBError:5:Input/Output Error
+rt=0x80 req=0x1f -> USBError:5:Input/Output Error
+rt=0x80 req=0x20 -> USBError:5:Input/Output Error
+rt=0x80 req=0x21 -> USBError:5:Input/Output Error
+rt=0x80 req=0x22 -> USBError:5:Input/Output Error
+rt=0x80 req=0x23 -> USBError:5:Input/Output Error

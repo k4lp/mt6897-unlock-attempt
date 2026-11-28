@@ -1,0 +1,33 @@
+  handshake refused (attempt 1)
+  handshake refused (attempt 2)
+  handshake refused (attempt 3)
+waiting for 0e8d:0003 ...
+  device not present (attempt 4)
+waiting for 0e8d:0003 ...
+session up (attempt 5)
+
+########## 1 - plant a RAM marker ##########
+mode3 write marker: status=0000
+mode2 read marker:  status=0000 data=a55ac33cdeadbeef
+
+########## 2 - 0xF0 ZEROIZATION ##########
+  0xF0 written
+  echo: f0
+  response: 0 bytes: 
+
+########## 3 - what survived ##########
+mode2 read marker:  status=0000 data=a55ac33cdeadbeef
+
+########## 4 - the log, with 0xF0 the first command of the session ##########
+log_dd_after: length 69, 69 bytes: 0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b30…
+log_df_after: length 0, 0 bytes: 
+
+########## 5 - identifiers and gate ##########
+  echo mismatch sent=e1 got=00
+me_id: no echo
+  echo mismatch sent=e7 got=00
+soc_id: no echo
+  echo mismatch sent=d1 got=e1
+READ32 0x02000000: status=None data=
+aborted: USBTimeoutError(10060, 'Operation timed out')
+result: p22_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-125459-p22_zeroize_effect.log

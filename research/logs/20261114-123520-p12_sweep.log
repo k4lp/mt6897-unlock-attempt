@@ -1,0 +1,25 @@
+waiting for 0e8d:0003 ...
+session up (attempt 1)
+
+########## PHASE 1 - read-only harvest ##########
+  echo mismatch sent=ff got=05
+brom_version: no echo
+bl_ver: 0 bytes: 
+hw_code: 4 bytes: 12030000
+hw_sw_ver: 8 bytes: 8a00ca0000000000
+pl_cap: 0 bytes: 
+target_config: 6 bytes: 000000e70000
+me_id: announced length 16
+me_id: 16 bytes: xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+me_id text:
+T.u......`...n2.
+  echo mismatch sent=e7 got=00
+soc_id: no echo
+  echo mismatch sent=dd got=00
+brom_log_dd: no echo
+  echo mismatch sent=df got=e7
+brom_log_df: no echo
+
+### 0xE8 - cert content (mtkclient: returns 0x100A00 cert)
+aborted: USBTimeoutError(10060, 'Operation timed out')
+result: p12_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-123520-p12_sweep.log

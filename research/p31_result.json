@@ -1,0 +1,67 @@
+{
+  "read32": {
+    "0x2000000": "1d08",
+    "0x2005e80": "1d0a"
+  },
+  "wgate": [
+    {
+      "cmd": "WRITE16",
+      "echo": "d2",
+      "status": "1d04"
+    },
+    {
+      "cmd": "WRITE32",
+      "echo": "d4",
+      "status": "1d04"
+    }
+  ],
+  "da": [
+    {
+      "tag": "m3 @0x00000028 len 0x0004",
+      "status": "0000",
+      "data": "",
+      "wrote": true
+    },
+    {
+      "tag": "m3 @0x00000024 len 0x0008",
+      "status": "0000",
+      "data": "",
+      "wrote": true
+    },
+    {
+      "tag": "m3 @0x00000020 len 0x002c",
+      "status": "1d1c"
+    },
+    {
+      "tag": "m3 @0x00000024 len 0x002c",
+      "status": "1d1c"
+    },
+    {
+      "tag": "m3 @0xffffffe0 len 0x002c",
+      "status": "1d1a"
+    },
+    {
+      "tag": "m3 @0xfffffffc len 0x0008",
+      "status": "1d1a"
+    }
+  ],
+  "c6": [
+    {
+      "addr": "0x1000c000",
+      "echo": "1000c000",
+      "payload": ""
+    },
+    {
+      "addr": "0x1000e000",
+      "echo": "1000e0",
+      "payload": ""
+    }
+  ],
+  "recoveries": [
+    {
+      "after": "0xC6 @0x1000E000",
+      "ok": false
+    }
+  ],
+  "stopped": "0xC6 @0x1000e000 truncated echo"
+}

@@ -1,0 +1,50 @@
+=== starting p37_unmapped.py at 13:52:43 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+
+########## A - baseline ##########
+hw_code: True
+
+########## B - 0xD0 READ16 ##########
+0xD0 @0x2000000  args[02000000->02000000 00000001->00000001]  payload=1d08
+0xD0 @0x0        args[00000000->00000000 00000001->00000001]  payload=1d08
+
+########## C - 0xEB / 0xDB bare ##########
+0xEB bare        args[]  payload=-
+0xDB bare        args[]  payload=0000
+
+########## D - 0xE5 / 0xE4 / 0xE6 with a dword argument ##########
+0xE5 + 0x00000000 args[00000000->00000000]  payload=7054
+0xE5 + 0x02000000 args[02000000->02000000]  payload=7054
+0xE4 + 0x00000000 arg 00000000 -> 703a0000 (not an echo)
+0xE4 + 0x00000000 args[00000000->703a0000]  payload=0000
+0xE4 + 0x02000000 arg 02000000 -> 703a0200 (not an echo)
+0xE4 + 0x02000000 args[02000000->703a0200]  payload=0000
+0xE6 + 0x00000000 arg 00000000 -> 70540000 (not an echo)
+0xE6 + 0x00000000 args[00000000->70540000]  payload=0000
+0xE6 + 0x02000000 arg 02000000 -> 70540200 (not an echo)
+0xE6 + 0x02000000 args[02000000->70540200]  payload=0000
+
+########## E - legacy 0x7C / 0x7D (value 0 only) ##########
+0x7C @0          args[00000000->00000000]  payload=-
+0x7D @0 = 0      args[00000000->00000000 0000->0000]  payload=-
+
+########## F - 0xC8 + 0xB1 (run_ext_cmd shape) ##########
+   stopped: 0xC8 sync before
+
+!! 0xC8/0xB1: recovering (release, 32s silence)
+waiting up to 40 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+   session back
+
+########## G - state ##########
+pipe alive: True
+READ32 0x02000000: 1d08
+ME_ID length=16 body=xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff
+
+summary: {"recoveries": [{"after": "0xC8/0xB1", "ok": true}], "alive_final": true, "read32_final": "1d08", "me_id_after": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"}
+result: p37_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-135244-p37_unmapped.log
+=== p37_unmapped.py finished (exit 0) at 13:53:32 ===
+=== queue empty ===

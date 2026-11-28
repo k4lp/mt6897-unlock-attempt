@@ -1,0 +1,77 @@
+{
+  "read32": [
+    {
+      "addr": "0x2000000",
+      "len": "0x1",
+      "status": "1d08"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x0",
+      "status": "1d09"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x1",
+      "status": "1d08"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x2",
+      "status": "1d08"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x1000",
+      "status": "1d0a"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x40000000",
+      "status": "1d19"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0xffffffff",
+      "status": "1d19"
+    },
+    {
+      "addr": "0x2000000",
+      "len": "0x1",
+      "status": "1d08"
+    }
+  ],
+  "e2": [
+    {
+      "sent_len": "0x0",
+      "rlen": "00000000",
+      "status": "7016"
+    },
+    {
+      "sent_len": "0x1",
+      "rlen": "00000001",
+      "status": "1d0c"
+    },
+    {
+      "sent_len": "0x100",
+      "rlen": "00000100",
+      "status": "1d0c"
+    },
+    {
+      "sent_len": "0x1000",
+      "rlen": "00001000",
+      "status": "1d0c"
+    },
+    {
+      "sent_len": "0x40000000",
+      "rlen": "40000000",
+      "status": "1d0c"
+    },
+    {
+      "sent_len": "0xffffffff",
+      "rlen": "ffffffff",
+      "status": "1d0c"
+    }
+  ],
+  "alive_final": true
+}

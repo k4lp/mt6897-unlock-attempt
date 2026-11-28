@@ -1,0 +1,63 @@
+=== starting p31_ladder2.py at 13:29:05 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 3, +22s)
+session up at +22s
+
+########## A - baseline ##########
+hw_code: True
+READ32 @0x02000000: status=1d08
+READ32 @0x02005e80: status=1d0a
+
+########## B - write gate: 0xD2 / 0xD4 with a zero payload ##########
+-- WRITE16 @0x02004000 len 2 (zeros)
+   echo: d2
+   arg 02004000 -> 02004000
+   arg 00000002 -> 00000002
+   status: 1d04
+   pipe after: alive
+-- WRITE32 @0x02004000 len 4 (zeros)
+   echo: d4
+   arg 02004000 -> 02004000
+   arg 00000004 -> 00000004
+   status: 1d04
+   pipe after: alive
+
+########## C - 0xDA mode 3: controls, then overrun ##########
+-- in bounds
+m3 @0x00000028 len 0x0004                  status=0000  ACCEPTED  trailer=0000
+-- ends exactly at the end
+m3 @0x00000024 len 0x0008                  status=0000  ACCEPTED  trailer=0000
+-- OVERRUN 0x20 past
+m3 @0x00000020 len 0x002c                  status=1d1c  refused
+-- OVERRUN 0x24 past
+m3 @0x00000024 len 0x002c                  status=1d1c  refused
+-- WRAP below base
+m3 @0xffffffe0 len 0x002c                  status=1d1a  refused
+-- WRAP 4 past base
+m3 @0xfffffffc len 0x0008                  status=1d1a  refused
+
+########## D - 0xC6 neighbours, then the address that bites ##########
+0xC6 @0x1000c000  echo=1000c000 (full)  payload=-
+0xC6 @0x1000e000  echo=1000e0 (TRUNCATED)  payload=-
+
+!! 0xC6 @0x1000E000: recovering (release, 32s silence, re-handshake)
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+   handshake refused, waiting for the next power cycle
+   could not recover - need a power cycle
+ladder stopped: 0xC6 @0x1000e000 truncated echo
+
+summary: {"wgate": [{"cmd": "WRITE16", "echo": "d2", "status": "1d04"}, {"cmd": "WRITE32", "echo": "d4", "status": "1d04"}], "recoveries": [{"after": "0xC6 @0x1000E000", "ok": false}], "stopped": "0xC6 @0x1000e000 truncated echo"}
+result: p31_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-132906-p31_ladder2.log
+=== p31_ladder2.py finished (exit 0) at 13:30:50 ===
+=== queue empty ===

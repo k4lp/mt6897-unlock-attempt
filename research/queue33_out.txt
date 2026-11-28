@@ -1,0 +1,81 @@
+=== starting p33_writes.py at 13:35:06 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 2, +22s)
+session up at +22s
+
+########## 1 - baseline ##########
+hw_code: True
+
+########## 2 - write gate: is auth checked before or after bounds ##########
+WRITE32 valid-ish aligned @0x02004000 len 4   status=1d04
+WRITE32 address zero @0x00000000 len 4   status=1d02
+WRITE32 misaligned @0x00000002 len 4   status=1d01
+WRITE32 top of space @0xfffffff0 len 4   status=706b
+WRITE16 valid-ish aligned @0x02004000 len 2   status=1d04
+WRITE16 address zero @0x00000000 len 2   status=1d02
+WRITE16 misaligned @0x00000002 len 2   status=1d02
+WRITE16 top of space @0xfffffff0 len 2   status=1d02
+
+########## 3 - 0xC8 cache control by address ##########
+0xC8 @0x00000000  arg_echo=00000000  payload=-
+0xC8 @0x02004000  arg_echo=02004000  payload=-
+0xC8 @0x02005e80  arg_echo=02005e80  payload=-
+
+########## 4 - 0xC7 PWR_WRITE16, zeros, blind ##########
+0xC7 @0x02004000 = 0x0000  addr_echo=02004000  val_echo=0000  payload=-
+   stopped: 0xC7 @0x2004000 killed the pipe
+
+!! 0xC7 @0x2004000: recovering (release, 32s silence)
+waiting up to 40 min for a power cycle (0e8d:0003)
+device on the bus (poll 5, +32s)
+session up at +32s
+   session back
+0xC7 @0x00000000 = 0x0000  addr_echo=00000000  val_echo=0000  payload=-
+
+########## 5 - survival and state ##########
+pipe alive: True
+READ32 0x02000000: status=1d08
+ME_ID: length=16 body=16 trailer=0000
+0xDA mode0 @0: status=0000 data=00000000000000000000000000000000 tr=0000
+mode3 marker write: trailer=0000
+mode2 read-back: status=0000 data=a55ac33c  WROTE
+
+summary: {"c8": [{"addr": "0x0", "arg_echo": "00000000", "payload": ""}, {"addr": "0x2004000", "arg_echo": "02004000", "payload": ""}, {"addr": "0x2005e80", "arg_echo": "02005e80", "payload": ""}], "pwr_write": [{"addr": "0x2004000", "value": 0, "addr_echo": "02004000", "val_echo": "0000", "payload": ""}, {"addr": "0x0", "value": 0, "addr_echo": "00000000", "val_echo": "0000", "payload": ""}], "recoveries": [{"after": "0xC7 @0x2004000", "ok": true}], "alive_final": true, "read32_final": "1d08", "me_id_after": {"length": 16, "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"}, "mode0_after": {"status": "0000", 
+result: p33_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-133506-p33_writes.log
+=== p33_writes.py finished (exit 0) at 13:36:39 ===
+=== starting p32_lengths.py at 13:36:41 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+handshake refused; quiet until the device is replugged
+wedged device left the bus - a fresh one can be used
+device on the bus (poll 17, +94s)
+session up at +94s
+
+########## A - baseline ##########
+hw_code: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+########## B - READ32 with lengths that cannot be satisfied ##########
+READ32 @0x02000000 len 0x00000000  status=1d09
+READ32 @0x02000000 len 0x00000001  status=1d08
+READ32 @0x02000000 len 0x00000002  status=1d08
+READ32 @0x02000000 len 0x00001000  status=1d0a
+READ32 @0x02000000 len 0x40000000  status=1d19
+READ32 @0x02000000 len 0xffffffff  status=1d19
+
+########## C - 0xE2 SEND_AUTH length ladder ##########
+0xE2 len 0x00000000  rlen=00000000  status=7016
+0xE2 len 0x00000001  rlen=00000001  status=1d0c
+0xE2 len 0x00000100  rlen=00000100  status=1d0c
+0xE2 len 0x00001000  rlen=00001000  status=1d0c
+0xE2 len 0x40000000  rlen=40000000  status=1d0c
+0xE2 len 0xffffffff  rlen=ffffffff  status=1d0c
+
+########## D - final state ##########
+pipe alive at end: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+summary: {"e2": [{"sent_len": "0x0", "rlen": "00000000", "status": "7016"}, {"sent_len": "0x1", "rlen": "00000001", "status": "1d0c"}, {"sent_len": "0x100", "rlen": "00000100", "status": "1d0c"}, {"sent_len": "0x1000", "rlen": "00001000", "status": "1d0c"}, {"sent_len": "0x40000000", "rlen": "40000000", "status": "1d0c"}, {"sent_len": "0xffffffff", "rlen": "ffffffff", "status": "1d0c"}], "alive_final": true}
+result: p32_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-133641-p32_lengths.log
+=== p32_lengths.py finished (exit 0) at 13:38:15 ===
+=== queue empty ===

@@ -1,0 +1,33 @@
+=== starting p35_fresh_state.py at 13:45:17 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 2, +8s)
+session up at +8s
+
+########## A - is this a fresh boot ##########
+hw_code: True
+hw_code_fixed  12030000
+me_id          length=16 body=xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff trailer=0000
+target_config  000000e70000
+
+########## B - 0xE2 COLD (no SLA first) ##########
+0xE2 len 0x1     rlen=00000001 status=0000
+
+########## C - 0xE3 SLA challenge ##########
+  echo mismatch sent=e3 got=00
+0xE3 failed: 0xE3 no echo
+
+########## D - 0xE2 after 0xE3 ##########
+  echo mismatch sent=e2 got=e3
+post-SLA 0xE2 failed: 0xE2 len 0x1 no echo
+
+########## E - READ32 length bands at 0x02000000 ##########
+  echo mismatch sent=d1 got=80
+   stopped at len 0x0: READ32 @0x2000000 len 0x0
+
+########## F - gate re-check ##########
+pipe alive: False
+
+summary: {"fresh_hw": true, "hw_code_fixed": "12030000", "me_id": {"length": 16, "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff", "trailer": "0000"}, "target_config": "000000e70000", "e2": [{"len": "0x1", "rlen": "00000001", "status": "0000"}], "alive_final": false}
+result: p35_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-134518-p35_fresh_state.log
+=== p35_fresh_state.py finished (exit 0) at 13:45:28 ===
+=== queue empty ===

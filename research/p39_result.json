@@ -1,0 +1,94 @@
+{
+  "e4": [
+    {
+      "addr": "0x2000000",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0000"
+    },
+    {
+      "addr": "0x2000002",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0002"
+    },
+    {
+      "addr": "0x2000004",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0004"
+    },
+    {
+      "addr": "0x2000006",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0006"
+    },
+    {
+      "addr": "0x2000008",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0008"
+    },
+    {
+      "addr": "0x200000a",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "000a"
+    },
+    {
+      "addr": "0x2000010",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "0010"
+    },
+    {
+      "addr": "0x2005e80",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "5e80"
+    },
+    {
+      "addr": "0x2005e60",
+      "status": "703a",
+      "value": "0200",
+      "trailer": "5e60"
+    },
+    {
+      "addr": "0x100a00",
+      "status": "703a",
+      "value": "0010",
+      "trailer": "0a00"
+    }
+  ],
+  "e6": [
+    {
+      "addr": "0x2000000",
+      "status": "7054",
+      "value": "0200",
+      "trailer": "0000"
+    },
+    {
+      "addr": "0x2000002",
+      "status": "7054",
+      "value": "0200",
+      "trailer": "0002"
+    },
+    {
+      "addr": "0x2000004",
+      "status": "7054",
+      "value": "0200",
+      "trailer": "0004"
+    },
+    {
+      "addr": "0x2000008",
+      "status": "7054",
+      "value": "0200",
+      "trailer": "0008"
+    }
+  ],
+  "verdict": "ECHO - all replies quote the argument's high half",
+  "alive_final": true,
+  "read32_final": "1d08",
+  "me_id_after": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"
+}

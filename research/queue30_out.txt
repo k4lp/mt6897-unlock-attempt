@@ -1,0 +1,22 @@
+=== starting p30_exploit_ladder.py at 13:27:21 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+session up at +0s
+
+########## 1 - baseline ##########
+hw_code: True
+READ32 @0x02000000: status=1d08
+READ32 @0x02005e80: status=1d0a
+
+########## 2 - 0xC4 then 0xC6 across register bases ##########
+0xC4 PWR_INIT bare                       payload=-
+0xC6 @0x10000000                         payload=-
+0xC6 @0x10001000                         payload=-
+0xC6 @0x10007000                         payload=-
+0xC6 @0x1000d000                         arg echo 1000d000 -> 1000d0
+desync, stopping: 0xC6 @0x1000d000
+
+summary: {"read32": {"0x2000000": "1d08", "0x2005e80": "1d0a"}, "baseline_ok": true, "desync": "0xC6 @0x1000d000"}
+result: p30_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-132722-p30_exploit_ladder.log
+=== p30_exploit_ladder.py finished (exit 0) at 13:27:26 ===
+=== queue empty ===

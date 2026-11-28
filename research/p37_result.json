@@ -1,0 +1,147 @@
+{
+  "steps": [
+    {
+      "name": "0xD0 @0x2000000",
+      "echo": "d0",
+      "args": [
+        {
+          "sent": "02000000",
+          "back": "02000000"
+        },
+        {
+          "sent": "00000001",
+          "back": "00000001"
+        }
+      ],
+      "payload": "1d08"
+    },
+    {
+      "name": "0xD0 @0x0",
+      "echo": "d0",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "00000000"
+        },
+        {
+          "sent": "00000001",
+          "back": "00000001"
+        }
+      ],
+      "payload": "1d08"
+    },
+    {
+      "name": "0xEB bare",
+      "echo": "eb",
+      "args": [],
+      "payload": ""
+    },
+    {
+      "name": "0xDB bare",
+      "echo": "db",
+      "args": [],
+      "payload": "0000"
+    },
+    {
+      "name": "0xE5 + 0x00000000",
+      "echo": "e5",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "00000000"
+        }
+      ],
+      "payload": "7054"
+    },
+    {
+      "name": "0xE5 + 0x02000000",
+      "echo": "e5",
+      "args": [
+        {
+          "sent": "02000000",
+          "back": "02000000"
+        }
+      ],
+      "payload": "7054"
+    },
+    {
+      "name": "0xE4 + 0x00000000",
+      "echo": "e4",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "703a0000"
+        }
+      ],
+      "payload": "0000"
+    },
+    {
+      "name": "0xE4 + 0x02000000",
+      "echo": "e4",
+      "args": [
+        {
+          "sent": "02000000",
+          "back": "703a0200"
+        }
+      ],
+      "payload": "0000"
+    },
+    {
+      "name": "0xE6 + 0x00000000",
+      "echo": "e6",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "70540000"
+        }
+      ],
+      "payload": "0000"
+    },
+    {
+      "name": "0xE6 + 0x02000000",
+      "echo": "e6",
+      "args": [
+        {
+          "sent": "02000000",
+          "back": "70540200"
+        }
+      ],
+      "payload": "0000"
+    },
+    {
+      "name": "0x7C @0",
+      "echo": "7c",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "00000000"
+        }
+      ],
+      "payload": ""
+    },
+    {
+      "name": "0x7D @0 = 0",
+      "echo": "7d",
+      "args": [
+        {
+          "sent": "00000000",
+          "back": "00000000"
+        },
+        {
+          "sent": "0000",
+          "back": "0000"
+        }
+      ],
+      "payload": ""
+    }
+  ],
+  "recoveries": [
+    {
+      "after": "0xC8/0xB1",
+      "ok": true
+    }
+  ],
+  "alive_final": true,
+  "read32_final": "1d08",
+  "me_id_after": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"
+}

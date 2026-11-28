@@ -1,0 +1,93 @@
+=== starting p34_pmic.py at 13:37:13 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+handshake refused; quiet until the device is replugged
+wedged device left the bus - a fresh one can be used
+device on the bus (poll 11, +61s)
+handshake refused; quiet until the device is replugged
+wedged device left the bus - a fresh one can be used
+device on the bus (poll 30, +176s)
+session up at +176s
+
+########## 1 - baseline ##########
+hw_code: True
+
+########## 2 - 0xC4 PWR_INIT with an argument ##########
+0xC4 + u32 0: echo=c4/00000000 payload=-
+   pipe after init: alive
+
+########## 3 - PMIC index space, read then zero-write ##########
+
+-- register 0x0000
+0xC6 @0x0000  echo=00000000  payload=-  1238ms
+0xC7 @0x0000 = 0x0000  echo=00000000/0000  payload=-  1254ms
+
+-- register 0x0001
+0xC6 @0x0001  echo=00000001  payload=-  1246ms
+0xC7 @0x0001 = 0x0000  echo=00000001/0000  payload=-  1239ms
+
+-- register 0x0010
+0xC6 @0x0010  echo=00000010  payload=-  1237ms
+0xC7 @0x0010 = 0x0000  echo=00000010/0000  payload=-  1239ms
+
+-- register 0x0100
+0xC6 @0x0100  echo=00000100  payload=-  1236ms
+0xC7 @0x0100 = 0x0000  echo=00000100/0000  payload=-  1218ms
+
+-- register 0x1a00
+0xC6 @0x1a00  echo=00001a00  payload=-  1244ms
+0xC7 @0x1a00 = 0x0000  echo=00001a00/0000  payload=-  1237ms
+
+-- register 0x1b00
+0xC6 @0x1b00  echo=00001b00  payload=-  1238ms
+0xC7 @0x1b00 = 0x0000  echo=00001b00/0000  payload=-  1221ms
+
+-- register 0x2000
+0xC6 @0x2000  echo=00002000  payload=-  1238ms
+0xC7 @0x2000 = 0x0000  echo=00002000/0000  payload=-  1254ms
+
+########## 4 - 0xC5 PWR_DEINIT and survival ##########
+0xC5: echo=c5 payload=-
+pipe alive: True
+READ32 0x02000000: status=1d08
+ME_ID: length=16 body=16
+
+summary: {"baseline": true, "c4": {"echo": "c4", "arg": "00000000", "payload": ""}, "c5": {"echo": "c5", "payload": ""}, "alive_final": true, "read32_final": "1d08", "me_id_after": {"length": 16, "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"}}
+result: p34_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-133714-p34_pmic.log
+=== p34_pmic.py finished (exit 0) at 13:40:30 ===
+=== starting p32_lengths.py at 13:40:32 - power cycle the phone now ===
+waiting up to 45 min for a power cycle (0e8d:0003)
+device on the bus (poll 1, +0s)
+handshake refused; quiet until the device is replugged
+wedged device left the bus - a fresh one can be used
+device on the bus (poll 14, +73s)
+session up at +73s
+
+########## A - baseline ##########
+hw_code: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+########## B - READ32 with lengths that cannot be satisfied ##########
+READ32 @0x02000000 len 0x00000000  status=1d09
+READ32 @0x02000000 len 0x00000001  status=1d08
+READ32 @0x02000000 len 0x00000002  status=1d08
+READ32 @0x02000000 len 0x00001000  status=1d0a
+READ32 @0x02000000 len 0x40000000  status=1d19
+READ32 @0x02000000 len 0xffffffff  status=1d19
+
+########## C - 0xE2 SEND_AUTH length ladder ##########
+0xE2 len 0x00000000  rlen=00000000  status=7016
+0xE2 len 0x00000001  rlen=00000001  status=1d0c
+0xE2 len 0x00000100  rlen=00000100  status=1d0c
+0xE2 len 0x00001000  rlen=00001000  status=1d0c
+0xE2 len 0x40000000  rlen=40000000  status=1d0c
+0xE2 len 0xffffffff  rlen=ffffffff  status=1d0c
+
+########## D - final state ##########
+pipe alive at end: True
+READ32 @0x02000000 len 0x00000001  status=1d08
+
+summary: {"e2": [{"sent_len": "0x0", "rlen": "00000000", "status": "7016"}, {"sent_len": "0x1", "rlen": "00000001", "status": "1d0c"}, {"sent_len": "0x100", "rlen": "00000100", "status": "1d0c"}, {"sent_len": "0x1000", "rlen": "00001000", "status": "1d0c"}, {"sent_len": "0x40000000", "rlen": "40000000", "status": "1d0c"}, {"sent_len": "0xffffffff", "rlen": "ffffffff", "status": "1d0c"}], "alive_final": true}
+result: p32_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-134032-p32_lengths.log
+=== p32_lengths.py finished (exit 0) at 13:41:45 ===
+=== queue empty ===

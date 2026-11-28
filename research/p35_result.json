@@ -1,0 +1,18 @@
+{
+  "fresh_hw": true,
+  "hw_code_fixed": "12030000",
+  "me_id": {
+    "length": 16,
+    "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+    "trailer": "0000"
+  },
+  "target_config": "000000e70000",
+  "e2": [
+    {
+      "len": "0x1",
+      "rlen": "00000001",
+      "status": "0000"
+    }
+  ],
+  "alive_final": false
+}

@@ -1,0 +1,26 @@
+{
+  "read32": {
+    "0x2000000": "1d08",
+    "0x2005e80": "1d0a"
+  },
+  "baseline_ok": true,
+  "steps": [
+    {
+      "tag": "0xC4 PWR_INIT bare",
+      "payload": ""
+    },
+    {
+      "tag": "0xC6 @0x10000000",
+      "payload": ""
+    },
+    {
+      "tag": "0xC6 @0x10001000",
+      "payload": ""
+    },
+    {
+      "tag": "0xC6 @0x10007000",
+      "payload": ""
+    }
+  ],
+  "desync": "0xC6 @0x1000d000"
+}

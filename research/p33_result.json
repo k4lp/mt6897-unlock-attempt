@@ -1,0 +1,105 @@
+{
+  "writes": [
+    {
+      "cmd": "WRITE32 valid-ish aligned",
+      "addr": "0x2004000",
+      "len": 4,
+      "status": "1d04"
+    },
+    {
+      "cmd": "WRITE32 address zero",
+      "addr": "0x0",
+      "len": 4,
+      "status": "1d02"
+    },
+    {
+      "cmd": "WRITE32 misaligned",
+      "addr": "0x2",
+      "len": 4,
+      "status": "1d01"
+    },
+    {
+      "cmd": "WRITE32 top of space",
+      "addr": "0xfffffff0",
+      "len": 4,
+      "status": "706b"
+    },
+    {
+      "cmd": "WRITE16 valid-ish aligned",
+      "addr": "0x2004000",
+      "len": 2,
+      "status": "1d04"
+    },
+    {
+      "cmd": "WRITE16 address zero",
+      "addr": "0x0",
+      "len": 2,
+      "status": "1d02"
+    },
+    {
+      "cmd": "WRITE16 misaligned",
+      "addr": "0x2",
+      "len": 2,
+      "status": "1d02"
+    },
+    {
+      "cmd": "WRITE16 top of space",
+      "addr": "0xfffffff0",
+      "len": 2,
+      "status": "1d02"
+    }
+  ],
+  "c8": [
+    {
+      "addr": "0x0",
+      "arg_echo": "00000000",
+      "payload": ""
+    },
+    {
+      "addr": "0x2004000",
+      "arg_echo": "02004000",
+      "payload": ""
+    },
+    {
+      "addr": "0x2005e80",
+      "arg_echo": "02005e80",
+      "payload": ""
+    }
+  ],
+  "pwr_write": [
+    {
+      "addr": "0x2004000",
+      "value": 0,
+      "addr_echo": "02004000",
+      "val_echo": "0000",
+      "payload": ""
+    },
+    {
+      "addr": "0x0",
+      "value": 0,
+      "addr_echo": "00000000",
+      "val_echo": "0000",
+      "payload": ""
+    }
+  ],
+  "recoveries": [
+    {
+      "after": "0xC7 @0x2004000",
+      "ok": true
+    }
+  ],
+  "alive_final": true,
+  "read32_final": "1d08",
+  "me_id_after": {
+    "length": 16,
+    "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff"
+  },
+  "mode0_after": {
+    "status": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "mode3_control": {
+    "status": "0000",
+    "data": "a55ac33c"
+  }
+}

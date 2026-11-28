@@ -1,0 +1,68 @@
+{
+  "arg_mismatch": [
+    {
+      "cmd": "0xe4",
+      "w": "0xdeadbeef",
+      "back": "703ade"
+    },
+    {
+      "cmd": "0xe4",
+      "w": "0xffff0000",
+      "back": "703a0505"
+    },
+    {
+      "cmd": "0xe4",
+      "w": "0x12345678",
+      "back": "703a1234"
+    },
+    {
+      "cmd": "0xe4",
+      "w": "0x0",
+      "back": "703a0000"
+    },
+    {
+      "cmd": "0xe6",
+      "w": "0xdeadbeef",
+      "back": "7054de"
+    },
+    {
+      "cmd": "0xe6",
+      "w": "0x12345678",
+      "back": "70541234"
+    }
+  ],
+  "e4": [
+    {
+      "arg": "0xdeadbeef",
+      "reply": ""
+    },
+    {
+      "arg": "0xffff0000",
+      "reply": "0000"
+    },
+    {
+      "arg": "0x12345678",
+      "reply": "5678"
+    },
+    {
+      "arg": "0x0",
+      "reply": "0000"
+    }
+  ],
+  "recoveries": [
+    {
+      "after": "0xE4 0xffff",
+      "ok": true
+    },
+    {
+      "after": "0xE6 0xffff",
+      "ok": true
+    }
+  ],
+  "e6": [
+    {
+      "arg": "0xdeadbeef",
+      "reply": ""
+    }
+  ]
+}

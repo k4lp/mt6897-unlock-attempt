@@ -1,0 +1,25 @@
+waiting for 0e8d:0003 ...
+session up (attempt 1)
+
+########## baseline ##########
+READ32 0x02000000                      status=1d08 data=
+0xDA 0x02000000                        status=1d1a data=
+
+########## FIRST CDC traffic: over-long GET_LINE_CODING (0xA1/0x25, 8) ##########
+  over-long GET_LINE_CODING failed: USBError(5, 'Input/Output Error')
+  plain GET_LINE_CODING(7) -> 00602400000008
+
+### overflow target 0x2000000
+  GET_DESCRIPTOR: USBTimeoutError(10060, 'Operation timed out')
+0xDA 0x0                               status=0000 data=00000000000000000000000000000000
+0xDA 0x40                              status=1d1a data=
+0xDA 0x10000                           status=1d1a data=
+0xDA 0x2000000                         status=1d1a data=
+READ32 0x02000000                      status=1d08 data=
+  pipe alive: True
+
+### overflow target 0x1000d000
+  SET_LINE_CODING overflow: USBError(5, 'Input/Output Error')
+  GET_DESCRIPTOR: USBError(5, 'Input/Output Error')
+aborted: USBError(5, 'Input/Output Error')
+result: p20_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124753-p20_kamakiri2_first.log

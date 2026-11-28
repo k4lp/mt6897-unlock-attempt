@@ -1,0 +1,16 @@
+{
+  "marker_before": "a55ac33cdeadbeef",
+  "marker_present_before": true,
+  "zeroize_echo": "f0",
+  "zeroize_response": "",
+  "marker_after": "a55ac33cdeadbeef",
+  "marker_present_after": true,
+  "log_dd_after_len": 69,
+  "log_dd_after": "0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d",
+  "log_df_after_len": 0,
+  "log_df_after": "",
+  "read32_after": {
+    "status": null,
+    "data": ""
+  }
+}

@@ -1,0 +1,7 @@
+session up (attempt 1)
+
+########## 0xE8 with arguments ##########
+0xE8 addr_100a00: 4 bytes: 700f0000
+0xE8 addr_100a00 text: p...
+aborted: USBError(5, 'Input/Output Error')
+result: p15_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124224-p15_final.log

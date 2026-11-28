@@ -1,0 +1,122 @@
+{
+  "hw_code": "12030000",
+  "base m2 @0x00 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "base m2 @0x10 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "m3 write M8 @0": {
+    "status": "0000",
+    "trailer": "0000"
+  },
+  "m2 @0x00 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "a55ac33cdeadbeef0000000000000000"
+  },
+  "m2 @0x04 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "deadbeef000000000000000000000000"
+  },
+  "m2 @0x08 len 0x08": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "0000000000000000"
+  },
+  "m2 @0x10 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "m2 @0x00 len 0x18": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "a55ac33cdeadbeef00000000000000000000000000000000"
+  },
+  "m2 @0x00 len 0x20": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "a55ac33cdeadbeef000000000000000000000000000000000000000000000000"
+  },
+  "m2 @0x00 len 0x40": {
+    "status": "1d1b",
+    "trailer": "",
+    "data": ""
+  },
+  "m2 @0x18 len 0x04": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000"
+  },
+  "m2 @0x1c len 0x04": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000"
+  },
+  "m2 @0x20 len 0x04": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000"
+  },
+  "m2 @0x30 len 0x04": {
+    "status": "1d1a",
+    "trailer": "",
+    "data": ""
+  },
+  "m2 @0x40 len 0x04": {
+    "status": "1d1a",
+    "trailer": "",
+    "data": ""
+  },
+  "m2 @0x80 len 0x04": {
+    "status": "1d1a",
+    "trailer": "",
+    "data": ""
+  },
+  "m2 @0xc0 len 0x04": {
+    "status": "1d1a",
+    "trailer": "",
+    "data": ""
+  },
+  "m2 @0xfc len 0x04": {
+    "status": "1d1a",
+    "trailer": "",
+    "data": ""
+  },
+  "m3 write M16 @0": {
+    "status": "0000",
+    "trailer": "0000"
+  },
+  "m2 @0x00 len 0x10 after M16": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "1112131415161718191a1b1c1d1e1f20"
+  },
+  "m3 write N8 @0x10": {
+    "status": "0000",
+    "trailer": "0000"
+  },
+  "m2 @0x10 len 0x10 after N8": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "77665544332211990000000000000000"
+  },
+  "m2 @0x00 len 0x10 after N8": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "1112131415161718191a1b1c1d1e1f20"
+  },
+  "m0 @0x00 len 0x10": {
+    "status": "0000",
+    "trailer": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "read32": "1d08",
+  "alive_final": true
+}

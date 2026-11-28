@@ -1,0 +1,14 @@
+{
+  "echo": "c6",
+  "steps": [
+    {
+      "sent": "0102",
+      "got": "0102"
+    },
+    {
+      "sent": "0304",
+      "got": "0304"
+    }
+  ],
+  "aborted": "USBError(5, 'Input/Output Error')"
+}

@@ -1,0 +1,13 @@
+{
+  "brom_version": null,
+  "bl_ver": "",
+  "hw_code": "12030000",
+  "hw_sw_ver": "8a00ca0000000000",
+  "pl_cap": "",
+  "target_config": "000000e70000",
+  "me_id_len": 16,
+  "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+  "soc_id": null,
+  "brom_log_dd": null,
+  "brom_log_df": null
+}

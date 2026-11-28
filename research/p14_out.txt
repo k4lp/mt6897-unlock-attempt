@@ -1,0 +1,42 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+session up (attempt 2)
+
+########## PHASE A - passive capture (20 s, send nothing) ##########
+captured 0 bytes
+
+########## PHASE B - remaining command sweep ##########
+cmd_72: write failed USBError(5, 'Input/Output Error')
+cmd_80: write failed USBError(5, 'Input/Output Error')
+cmd_88: write failed USBError(5, 'Input/Output Error')
+cmd_a0: write failed USBError(5, 'Input/Output Error')
+cmd_a1: write failed USBError(5, 'Input/Output Error')
+cmd_a2: write failed USBError(5, 'Input/Output Error')
+cmd_b0: write failed USBError(5, 'Input/Output Error')
+cmd_b1: write failed USBError(5, 'Input/Output Error')
+cmd_b3: write failed USBError(5, 'Input/Output Error')
+cmd_b6: write failed USBError(5, 'Input/Output Error')
+cmd_b9: write failed USBError(5, 'Input/Output Error')
+cmd_ba: write failed USBError(5, 'Input/Output Error')
+cmd_bf: write failed USBError(5, 'Input/Output Error')
+cmd_c0: write failed USBError(5, 'Input/Output Error')
+cmd_c1: write failed USBError(5, 'Input/Output Error')
+cmd_c2: write failed USBError(5, 'Input/Output Error')
+cmd_c3: write failed USBError(5, 'Input/Output Error')
+cmd_c4: write failed USBError(5, 'Input/Output Error')
+cmd_c5: write failed USBError(5, 'Input/Output Error')
+cmd_c6: write failed USBError(5, 'Input/Output Error')
+cmd_c7: write failed USBError(5, 'Input/Output Error')
+cmd_c8: write failed USBError(5, 'Input/Output Error')
+cmd_d9: write failed USBError(5, 'Input/Output Error')
+cmd_df: write failed USBError(5, 'Input/Output Error')
+cmd_fa: write failed USBError(5, 'Input/Output Error')
+cmd_fb: write failed USBError(5, 'Input/Output Error')
+cmd_fc: write failed USBError(5, 'Input/Output Error')
+cmd_fd: write failed USBError(5, 'Input/Output Error')
+cmd_fe: write failed USBError(5, 'Input/Output Error')
+cmd_ff: write failed USBError(5, 'Input/Output Error')
+
+########## PHASE C - 0xE8 with arguments ##########
+aborted: USBError(5, 'Input/Output Error')
+result: p14_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124002-p14_capture_sweep.log

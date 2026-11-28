@@ -1,0 +1,66 @@
+waiting for 0e8d:0003 ...
+session up (attempt 1)
+
+### 0xDA mode 0 sweep
+0xDA read 0x00000000                           status=0000 (0x0) data=00000000000000000000000000000000
+                                               ascii=................
+0xDA read 0x00000004                           status=1d1c (0x1d1c) data=
+0xDA read 0x00000010                           status=1d1a (0x1d1a) data=
+0xDA read 0x00000040                           status=1d1a (0x1d1a) data=
+0xDA read 0x00000100                           status=1d1a (0x1d1a) data=
+0xDA read 0x00001000                           status=1d1a (0x1d1a) data=
+0xDA read 0x00010000                           status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00                           status=1d1a (0x1d1a) data=
+0xDA read 0x1000d000                           status=1d1a (0x1d1a) data=
+0xDA read 0x1c007000                           status=1d1a (0x1d1a) data=
+0xDA read 0x00200000                           status=1d1a (0x1d1a) data=
+0xDA read 0x02000000                           status=1d1a (0x1d1a) data=
+0xDA read 0x02005e80                           status=1d1a (0x1d1a) data=
+0xDA read 0x40000000                           status=1d1a (0x1d1a) data=
+0xDA read 0x80000000                           status=1d1a (0x1d1a) data=
+
+### 0xDA length sweep (the gate looked length dependent)
+0xDA read 0x00000000 len=0x4                   status=0000 (0x0) data=00000000
+                                               ascii=....
+0xDA read 0x00000000 len=0x10                  status=0000 (0x0) data=00000000000000000000000000000000
+                                               ascii=................
+0xDA read 0x00000000 len=0x40                  status=1d1b (0x1d1b) data=
+0xDA read 0x00000000 len=0x100                 status=1d1b (0x1d1b) data=
+0xDA read 0x00000000 len=0x1000                status=1d1b (0x1d1b) data=
+0xDA read 0x00000000 len=0x10000               status=1d1b (0x1d1b) data=
+0xDA read 0x00010000 len=0x4                   status=1d1a (0x1d1a) data=
+0xDA read 0x00010000 len=0x10                  status=1d1a (0x1d1a) data=
+0xDA read 0x00010000 len=0x40                  status=1d1a (0x1d1a) data=
+0xDA read 0x00010000 len=0x100                 status=1d1a (0x1d1a) data=
+0xDA read 0x00010000 len=0x1000                status=1d1a (0x1d1a) data=
+0xDA read 0x00010000 len=0x10000               status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x4                   status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x10                  status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x40                  status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x100                 status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x1000                status=1d1a (0x1d1a) data=
+0xDA read 0x00100a00 len=0x10000               status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x4                   status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x10                  status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x40                  status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x100                 status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x1000                status=1d1a (0x1d1a) data=
+0xDA read 0x02000000 len=0x10000               status=1d1a (0x1d1a) data=
+
+### 0xDA cache modes (meta.py sequence)
+0xDA mode3 (cache write 0x01)                  status=0000 (0x0) data=
+0xDA mode2 (cache read)                        status=0000 (0x0) data=01
+                                               ascii=.
+
+### READ32 sweep
+READ32 0x00000000                              status=1d08 (0x1d08) data=
+READ32 0x00001000                              status=1d08 (0x1d08) data=
+READ32 0x00010000                              status=1d08 (0x1d08) data=
+READ32 0x00100a00                              status=1d08 (0x1d08) data=
+READ32 0x1c007050                              status=1d08 (0x1d08) data=
+READ32 0x02000000                              status=1d08 (0x1d08) data=
+READ32 0x02005e80                              status=1d0a (0x1d0a) data=
+
+### SLA bypass (KamakiriPl.initbrom)
+aborted: USBTimeoutError(10060, 'Operation timed out')
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-123239-p09_dasweep.log

@@ -1,0 +1,76 @@
+session up (attempt 1)
+
+########## PHASE A - baseline ##########
+--- memory probe [baseline] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+
+########## PHASE B - initbrom bypass ##########
+applying KamakiriPl.initbrom() (8-byte SET_LINE_CODING overflow)
+  ctrl(0x21) error: USBTimeoutError(10060, 'Operation timed out')
+  GET_LINE_CODING after overflow: None
+--- memory probe [after initbrom] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+
+########## PHASE C - bypass_2nd_da ##########
+applying KamakiriPl.bypass_2nd_da()
+  ctrl(0x6) error: USBTimeoutError(10060, 'Operation timed out')
+  ctrl(0x21) error: USBTimeoutError(10060, 'Operation timed out')
+  ctrl(0x20) error: USBTimeoutError(10060, 'Operation timed out')
+  ctrl(0x6) error: USBTimeoutError(10060, 'Operation timed out')
+--- memory probe [after bypass_2nd_da] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+
+########## PHASE D - Kamakiri2 cache path ##########
+applying Kamakiri2.kamakiri2(0x1000d000) (8-byte GET_LINE_CODING overflow)
+  ctrl(0x25) error: USBTimeoutError(10060, 'Operation timed out')
+  GET_LINE_CODING(0x25) -> None
+--- memory probe [after kamakiri2(0x1000d000)] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+applying Kamakiri2.kamakiri2(0x2005e80) (8-byte GET_LINE_CODING overflow)
+  ctrl(0x25) error: USBTimeoutError(10060, 'Operation timed out')
+  GET_LINE_CODING(0x25) -> None
+--- memory probe [after kamakiri2(0x2005e80)] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+applying Kamakiri2.kamakiri2(0x100a00) (8-byte GET_LINE_CODING overflow)
+  ctrl(0x25) error: USBTimeoutError(10060, 'Operation timed out')
+  GET_LINE_CODING(0x25) -> None
+--- memory probe [after kamakiri2(0x100a00)] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+applying Kamakiri2.kamakiri2(0x100000) (8-byte GET_LINE_CODING overflow)
+  ctrl(0x25) error: USBTimeoutError(10060, 'Operation timed out')
+  GET_LINE_CODING(0x25) -> None
+--- memory probe [after kamakiri2(0x100000)] ---
+READ32 0x08000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+READ32 0x02000000 -> be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED) data=
+0xDA    0x00000000 -> be=0x0000 le=0x0000 (be:?) data=00000000000000000000000000000000
+0xDA    0x02000000 -> be=0x1d1a le=0x1a1d (be:?) data=
+pipe alive: True
+
+########## PHASE E - dump whatever reads ##########
+no read access at 0x0 (be=0x1d1b le=0x1b1d (be:?) / be=0x1d08 le=0x081d (be:READ_AUTH_REQUIRED))
+no read access at 0x2000000 (be=0x1d1a le=0x1a1d (be:?) / be=0x1d0a le=0x0a1d (be:?))
+log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-123131-p08_bypass.log

@@ -1,0 +1,271 @@
+{
+  "challenge": {
+    "id": "jjkhfrh345bbhb5lk3j4",
+    "scope": "BOOTROM/PreLoader_ALL",
+    "target": "SKIP::DA/SLA/AUTH_FILE",
+    "device": "POCO X6 Pro 5G (duchamp) / MediaTek MT6897 (Dimensity 8300 Ultra)",
+    "mode": "BROM, VID_0E8D&PID_0003, USB CDC ACM, bulk EP 0x01/0x81, 512 B"
+  },
+  "unauthenticated_disclosure": {
+    "note": "read from a live BROM session with no DA, no SLA signature and no auth file; every status word was 0000",
+    "brom_version": "05",
+    "bl_ver": "fe",
+    "hw_code": "1203",
+    "hw_subcode": "8a00",
+    "hw_ver": "ca00",
+    "sw_ver": "0000",
+    "target_config": "e7",
+    "target_config_read_6_bytes": "000000e70000",
+    "target_flags": {
+      "SBC": true,
+      "SLA": true,
+      "DAA": true,
+      "EPP_PARAM_0x600": false,
+      "ROOT_CERT_REQUIRED": false,
+      "MEM_READ_AUTH": true,
+      "MEM_WRITE_AUTH": true,
+      "CMD_C8_BLOCKED": true
+    },
+    "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+    "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+    "brom_log": "\r\nF0: 102B 0000\r\nF7: 0000 0000\r\nV0: 0000 0000 [0001]\r\nDC: 0000 0000\r\n",
+    "brom_log_length": 69,
+    "sla_cmd_0xE3_status": "7017"
+  },
+  "brom_command_map": {
+    "note": "byte written -> what the BROM answers. 'echo' = the command byte echoed back. Per-command framing differs; treating every reply as an echo desyncs the pipe.",
+    "0xFF": "version byte 05, no echo",
+    "0xFE": "echo (0xfe marks BROM, not preloader)",
+    "0xFD": "echo + hw_code + hw_ver",
+    "0xFC": "echo + hw_subcode + hw_ver + sw_ver + status",
+    "0xFB": "echo only - no capability payload (p26)",
+    "0xFA": "echo only",
+    "0xBF": "echo only",
+    "0xD9": "echo only",
+    "0xDD": "echo + u32 length + boot log, NO status trailer",
+    "0xDF": "echo + u32 length + boot log + two-byte status trailer; length is 0 if 0xDD already drained the same buffer",
+    "0xD8": "echo + target_config + status",
+    "0xE1": "echo + u32 length + ME_ID + status",
+    "0xE7": "echo + u32 length + SOC_ID + status",
+    "0xE3": "echo + status 0x7017, no challenge follows",
+    "0xE2": "echo + u32 length -> u32 rlen (echo of the request) + status. Accepted cold with 0000; payload then answered with crc + status 0x8005 for a zero-filled dummy. Refused with 1d0c only if an earlier command in the session errored (see auth_path).",
+    "0xE4": "bare: echo + 703A. With a u32 argument: status 703A, then the HIGH 16 bits of the argument, then 0000 - 0x02000000 gives 703a 0200 0000 (p37)",
+    "0xE5": "echo + echoed dword + status 0x7054",
+    "0xE6": "bare: echo + 7054. With a u32 argument: status 7054, then the HIGH 16 bits of the argument, then 0000 (p37)",
+    "0xE8": "echo; with argument 0x100A00 -> 0x700F 0x0000, then the bulk endpoint stalls",
+    "0xF0": "ZEROIZATION - echo only, no payload and no status word",
+    "0xE9": "echo only; the sync check straight after it can fail without killing the pipe",
+    "0xEA": "echo + status 0x7090",
+    "0xD1": "READ32 - refused, see memory_gate.read32_length_bands",
+    "0xDA": "brom_register_access - see memory_gate",
+    "0xC4": "PWR_INIT - echo (+ arg echo if sent), no payload, no status",
+    "0xC5": "PWR_DEINIT - echo, no payload, no status",
+    "0xC6": "PWR_READ16 - echo + arg echo, no payload, no status; the argument is dereferenced (see pwr_block)",
+    "0xC7": "PWR_WRITE16 - echo + arg echo, no payload; fatal at an out-of-range register (see pwr_block)",
+    "0xC8": "cache control - echo + 4-byte arg echo, no payload, no status",
+    "others_0x72_0x80_0x88_0xB0_0xB3_0xB9_0xBA": "echo only",
+    "0xD0": "READ16 - echo + arg echos, then status 1d08 (same authorisation refusal as READ32); arguments consumed, no data (p37)",
+    "0xDB": "echo + status 0000, no payload (p37)",
+    "0xEB": "echo only, no payload (p37)",
+    "0x7C": "legacy PWR_READ16 - echo + arg echo, no payload (p37)",
+    "0x7D": "legacy PWR_WRITE16 - echo + arg echo, no payload; the pipe died during this block (p37)"
+  },
+  "framing_facts": {
+    "length_prefixed_trailer": "0xE1, 0xE7 and 0xDF end with a two-byte 0000 status trailer; 0xDD ends with none. The earlier 'every length-prefixed command ends with a trailer' rule is wrong and is what desynced p22.",
+    "boot_log_buffer": "0xDD and 0xDF share one 69-byte buffer that drains on first read, in either order (p26 read 0xDF first and got everything; 0xDD then returned length 0).",
+    "sla_0xE2_payload": "with status 0000 the BROM waits for exactly rlen payload bytes; not sending them eats the next command byte as payload (p35 desynced exactly this way).",
+    "descriptors": "string descriptors 1 and 2 declare bLength 38 although the text needs 16 bytes; a 255-byte request still returns 38. Fixed neighbour bytes, not a controllable over-read: the next descriptor, 0x02005E80, 0x02005E60, 0x00211129, and the start of string 0. Indexes 3-5 are rejected."
+  },
+  "memory_gate": {
+    "note": "status bytes as returned; READ32/0xE4-style words are big-endian, 0xDA is unpacked little-endian by mtkclient (mtk_preloader.py:896), which special-cases 0x1A1D. These codes are not in mtkclient's table; triggers are measured, names are not known.",
+    "read32_length_bands": {
+      "address_tested": "0x02000000",
+      "len_0x0": "1d09",
+      "len_0x1_to_0x200": "1d08 (authorisation refusal, length accepted)",
+      "len_0x400_to_0x10000": "1d0a",
+      "len_0x40000000_and_0xFFFFFFFF": "1d19",
+      "superseded_claim": "the old per-address table (0x02005E80 -> 1d0a 'unique') is wrong: 1d0a is a length band, reproduced at 0x02000000 with len 0x1000 (p32, p36). The section 6 'leaked pointer is the memory gate' inference is not supported."
+    },
+    "0xDA_mode0_read": {
+      "addr_0x00000000_len_0x01_to_0x10": "0000 (16 zero bytes - the only readable window)",
+      "addr_0x00000000_len_0x14_and_up": "1d1b (length too large, ceiling is 0x10)",
+      "addr_0x01_0x02_0x03_0x04_0x08_0x0C": "1d1c (not 16-byte aligned)",
+      "addr_0x10_0x14_0x18_0x1C_and_all_others": "1d1a (aligned but outside the allowed region)",
+      "note": "mode 0 and mode 2/3 are different objects: after writing a marker into the mode 2/3 buffer, mode 0 at 0 still returns 16 zero bytes (p25)."
+    },
+    "0xDA_cache": {
+      "what": "modes 2/3 are one flat byte-offset read/write buffer - not a memory address",
+      "size_exact": "0x2C bytes (p28): offset 0x24 + 4 reads, offset 0x2C -> 1d1a; length 0x2C at offset 0 reads in full, 0x30 -> 1d1b",
+      "mode2_rules": "length > 0x2C -> 1d1b; offset + length > 0x2C -> 1d1c; offset >= 0x2C -> 1d1a",
+      "mode3_rules": "identical checks (p31): in-bounds writes at 0x28/4 and 0x24/8 accepted 0000; 0x20/0x2C and 0x24/0x2C refused 1d1c; 0xFFFFFFE0/0x2C and 0xFFFFFFFC/8 refused 1d1a",
+      "overflow_primitive": "none - the offset check catches large values instead of wrapping them",
+      "leak": "none - zero at reset, returns only bytes written to it",
+      "pointer_redirect": "does not exist; a target address used as an offset is simply out of range (1d1a), a bounds check not an authorization decision"
+    },
+    "write_gate": {
+      "note": "p31, p33. 0xD2 WRITE16 and 0xD4 WRITE32, zero payload only, never accepted.",
+      "write32_at_0x02004000": "1d04 (authorisation)",
+      "write32_at_0x00000000": "1d02",
+      "write32_at_0x00000002_misaligned": "1d01",
+      "write32_at_0xFFFFFFF0": "706b",
+      "write16": "1d04 at 0x02004000; 1d02 for 0x0, 0x2 and 0xFFFFFFF0",
+      "check_order": "32-bit writes are checked address-first (align 1d01, range 1d02, top-of-space 706b) and authorised last (1d04); the 16-bit path collapses every non-valid address to 1d02",
+      "effect": "nothing was ever written; identifier reads and READ32 unchanged afterwards"
+    },
+    "pwr_block": {
+      "note": "p28, p33, p34. The block is not inert-by-omission and not a stub, but it never returns data.",
+      "0xC4": "echo; with a u32 argument it echoes the argument; pipe survives",
+      "0xC5": "echo; pipe survives",
+      "0xC6": "echo + echo of a 2-, 4- or 6-byte argument, no payload, no status. Full echo at 0x0, 0x02005E80, 0x10000000, 0x10001000, 0x10007000, 0x1000C000. Echo TRUNCATED to 3 of 4 bytes at 0x1000D000 and 0x1000E000, after which the bulk pipe is dead - the argument is dereferenced, so this is a denial-of-service on the BROM, not a read primitive.",
+      "0xC7": "echo + arg echo, no payload. Fatal at 0x02004000 (bulk pipe dead after the value echo). At 0x0000, 0x0001, 0x0010, 0x0100, 0x1A00, 0x1B00 and 0x2000 with value 0 it echoes both arguments and the pipe survives every one.",
+      "0xC8": "echo + 4-byte address arg echo, no payload, no status; survives at 0x0, 0x02004000 and 0x02005E80",
+      "read_back": "none. 0xC6 returns no data anywhere, so a PWR write is blind: silence is the only result and silence is indistinguishable from a no-op.",
+      "state_after_all_of_it": "ME_ID xxxxxxxx..., READ32 still 1d08, log still readable, pipe alive - no observable write and no observable damage"
+    },
+    "auth_path": {
+      "0xE2_cold_len_1": "rlen=00000001, status=0000, payload taken, crc=0000, status2=8005",
+      "0xE2_len_0": "rlen=00000000, status=7016",
+      "0xE2_after_erroring_read32": "rlen echoes the length, status=1d0c, before any payload - an error latch, not a permanent closure",
+      "0xE3_sla": "7017, no challenge; the gate does not move (p19)"
+    },
+    "after_0xE3_SLA": "unchanged (READ32 still 1d08, 0xDA still 1d1a) - 0x7017 does not open the gate",
+    "after_dummy_auth": "unchanged (dummy rejected with 0x8005)"
+  },
+  "zeroization_0xF0": {
+    "sent": "twice, in two sessions (p21, p22), plus earlier attempts - at least three times in total",
+    "response": "echo f0, then 0 bytes - no payload, no status word",
+    "proven": "in p22 the mode 2/3 buffer marker a55ac33cdeadbeef and the 69-byte log both survive 0xF0",
+    "not_proven": "the identifier, READ32, mode 0 and pipe-alive 'after' rows in the write-up come from p21 alone, not from a before/after around 0xF0 in one run",
+    "verdict": "accepted and echoed, no observable effect in p22; what it does inside the BROM is unknown and it should not be sent again"
+  },
+  "bypass_attempts": {
+    "kamakiri_pl_initbrom_8byte_set_line_coding": "wedges the CDC control endpoint (GET_LINE_CODING then times out); bulk pipe survives; SLA gate not lowered",
+    "kamakiri_pl_bypass_2nd_da": "same",
+    "kamakiri2_overlong_get_line_coding_0x25": "the BROM rejects bRequest 0x25 outright (USBError 5) - Kamakiri2 cannot run its first step on this chip; plain 0x21 still returns 00602400000008",
+    "zero_filled_dummy_auth": "length accepted (0000), payload uploaded, rejected at verification with 0x8005; gate unchanged",
+    "pwr_block_writes": "0xC7 zero writes at PMIC index space are silent and harmless; out-of-range 0x02004000 wedges the bulk pipe; nothing opened",
+    "read32_length_abuse": "len 0 -> 1d09, len up to 0x200 -> 1d08, larger -> 1d0a, absurd -> 1d19; no length reaches data"
+  },
+  "operational_notes": {
+    "handshake": "accepted only in the BROM's initial state. After commands it is ignored, and a quick replug does NOT restore it - a full power-off cycle is needed. A refused handshake must not be retried against the same device; a wedged BROM stays enumerated with a dead bulk pipe.",
+    "wedged_vs_gone": "after a fatal command the device can stay on the bus (pipe wedge) or leave it (re-enumeration). Distinguish with a plain usb.core.find before blaming the cable.",
+    "no_handshake_spam": "p18/p24 wedged the pipe with tight retry loops; one attempt per appearance is the rule.",
+    "usbdk": "the device is bound to usbser (COM5); bulk transfers need libusb with LIBUSB_OPTION_USE_USBDK",
+    "recovery": "a wedged-but-enumerated BROM often recovers without a battery pull: drop the handle, stay quiet ~30 s, then exactly one handshake on a fresh handle (p37 succeeded first try). A quick replug alone does not restore the handshake."
+  },
+  "preloader_command_table": {
+    "note": "engineering duchamp preloader payload, jump table at 0x0209BAB0 (file offset 0x9AAB0), 40 signed 32-bit offsets relative to dispatch base 0x020091D8; base solved from three documented handler addresses and re-verified against five",
+    "supported": {
+      "0xC4": "0x020091E8",
+      "0xC5": "0x0200963C",
+      "0xC6": "0x020092A0",
+      "0xC7": "0x020092EC",
+      "0xD0": "0x02009334",
+      "0xD1": "0x02009340",
+      "0xD2": "0x02009254",
+      "0xD3": "0x02009384",
+      "0xD4": "0x02009390",
+      "0xD5": "0x020093C0",
+      "0xD7": "0x02009480",
+      "0xD8": "0x02009578",
+      "0xDB": "0x0200963C",
+      "0xE1": "0x020095AC",
+      "0xE7": "0x02009260",
+      "0xE8": "0x020091E8",
+      "0xE9": "0x020095C0",
+      "0xEA": "0x020095D8",
+      "0xEB": "0x02009160"
+    },
+    "not_supported_default_0x02009194": [
+      "0xC8",
+      "0xC9",
+      "0xCA",
+      "0xCB",
+      "0xCC",
+      "0xCD",
+      "0xCE",
+      "0xCF",
+      "0xD6",
+      "0xD9",
+      "0xDA",
+      "0xDC",
+      "0xDD",
+      "0xDE",
+      "0xDF",
+      "0xE0",
+      "0xE2",
+      "0xE3",
+      "0xE4",
+      "0xE5",
+      "0xE6"
+    ],
+    "conclusion": "0xDA is BROM-only; the 2026 production payload has no such dispatcher at all"
+  },
+  "superseded_claims": [
+    "'every length-prefixed command ends with a status trailer' - false for 0xDD",
+    "'0x20-byte window at address 0' for 0xDA mode 0 - it is at most 0x10",
+    "'8-byte scratch object' for 0xDA modes 2/3 - it is a 0x2C-byte byte-offset buffer",
+    "'0x02005E80 answers 1d0a uniquely, so the leaked pointer is the memory gate' - 1d0a is a length band",
+    "'the EP0 descriptor read is a controllable over-read' - it is a fixed 38-byte descriptor",
+    "'the PWR / OLD_SLA / cache block is inert' - it accepts and echoes arguments, returns no data, and can wedge the pipe",
+    "'roughly 15 error replies end the session' - p23 took about 30 refusals and stayed alive",
+    "'0xE2 is refused with 1d0c' - it is accepted cold with 0000; 1d0c is an error latch within a session"
+  ],
+  "artefacts": {
+    "me_id.bin": "16 bytes",
+    "soc_id.bin": "32 bytes",
+    "brom_log_dd.bin": "69 bytes",
+    "p13_result.json": "clean harvest run",
+    "p16_result.json": "command sweep run",
+    "p25_result.json": "0xDA mode 2/3 buffer map",
+    "p26_result.json": "read-only framing run",
+    "p28_result.json": "0xDA bounds + PWR block with arguments",
+    "p29_result.json": "OLD_SLA block, 0xE9/0xEA, gate re-check",
+    "p30_result.json": "0xC6 register sweep, first 0x1000D000 crash",
+    "p31_result.json": "write gate, mode 3 overrun, recovery",
+    "p32_result.json": "length abuse in READ32 and 0xE2",
+    "p33_result.json": "write-gate code map, 0xC8, 0xC7",
+    "p34_result.json": "PMIC index ladder with zero values",
+    "p35_result.json": "cold 0xE2 (desynced mid-run, see corrections item 21)",
+    "p36_result.json": "0xE2 framing, READ32 length bands, 1d0c latch",
+    "p37_result.json": "unmapped command bytes 0xD0/0xDB/0xEB/0xE4/0xE6/0x7C/0x7D"
+  },
+  "conclusion": {
+    "result": "the \"skip DA/SLA/AUTH_FILE\" target is reachable for the identifier surface and not for the memory/certificate surface",
+    "reachable": [
+      "ME_ID",
+      "SOC_ID",
+      "hw code / hw ver / sw ver",
+      "target config",
+      "69-byte boot log"
+    ],
+    "closed": {
+      "memory_read_0xD1_0xD0": "1d08 at every address and length band",
+      "register_access_0xDA": "private 0x2C-byte byte-offset buffer, bounds-checked in modes 2 and 3, no overflow and no pointer redirect",
+      "memory_write_0xD2_0xD4": "1d04 / 1d02 / 1d01 / 706b, never accepted",
+      "sla_0xE3": "7017, gate unmoved",
+      "auth_file_0xE2": "length accepted (0000), payload refused at verification with 8005",
+      "certificate_0xE8": "700F, then the bulk endpoint stalls",
+      "pwr_block_0xC4_to_0xC8": "echoes arguments, returns no data, no read-back exists",
+      "transport": "bRequest 0x25 not implemented; string descriptors fixed at 38 bytes"
+    },
+    "da_bypass_shapes_and_why_none_apply": [
+      "a BROM bug before the signature check: 40+ commands mapped both directions, mode-3 bounds sound, nothing found",
+      "a signing key: absent; the live check refuses with 8005",
+      "patching the DA: pointless, the BROM verifies the image before executing it",
+      "a preloader with the download dispatcher: the 2026 payload has none and the 2024 handlers are all auth-gated"
+    ],
+    "disclosure_class": "CVE-2026-20435-class unauthenticated identifier disclosure"
+  },
+  "fault_injection_assessment": {
+    "status": "assessed, not attempted; not reachable from the BROM interface",
+    "why_brom_cannot_drive_it": [
+      "timing: 0xC7 is a serial command with a millisecond round trip; verification is a microsecond window",
+      "no oracle: 0xC6 returns no data, so a PWR write cannot be scored as missed/reset/faulted",
+      "transport: a rail-affecting write kills the bulk pipe, which must coincide with an 0xE2 upload in flight"
+    ],
+    "observed_effect_of_bad_rail_writes": "rapid connect/disconnect flapping = SoC reset, not a skipped comparison (p31-p34)",
+    "what_a_real_attempt_requires": "external microsecond-timed rail disturbance, a trigger marking the verification window, and an oracle scoring each attempt - a bench rig outside this repository",
+    "note": "nothing here is evidence for or against fault injection on this part; the BROM simply cannot attempt it"
+  }
+}

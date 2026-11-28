@@ -1,0 +1,21 @@
+{
+  "brom_version": "05",
+  "bl_ver": "fe",
+  "hw_code": "12030000",
+  "hw_sw_ver": "8a00ca0000000000",
+  "pl_cap": "fb",
+  "target_config": "000000e70000",
+  "me_id_len": 16,
+  "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+  "me_id_trailer": "0000",
+  "soc_id_len": 32,
+  "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+  "soc_id_trailer": "0000",
+  "brom_log_dd_len": 69,
+  "brom_log_dd": "0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d",
+  "brom_log_df_len": 0,
+  "e8_0": "",
+  "cmd_e9": "",
+  "cmd_ea": "7090",
+  "cmd_e5": "7054"
+}

@@ -1,0 +1,156 @@
+{
+  "mode0_0_len_1": {
+    "status": "0000",
+    "data": "00"
+  },
+  "mode0_0_len_4": {
+    "status": "0000",
+    "data": "00000000"
+  },
+  "mode0_0_len_8": {
+    "status": "0000",
+    "data": "0000000000000000"
+  },
+  "mode0_0_len_10": {
+    "status": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "mode0_0_len_14": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_18": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_1c": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_20": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_21": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_24": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_0_len_40": {
+    "status": "1d1b",
+    "data": ""
+  },
+  "mode0_1": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_2": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_3": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_4": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_8": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_c": {
+    "status": "1d1c",
+    "data": ""
+  },
+  "mode0_10": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode0_14": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode0_18": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode0_1c": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_0": {
+    "status": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "mode2_4": {
+    "status": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "mode2_10": {
+    "status": "0000",
+    "data": "00000000000000000000000000000000"
+  },
+  "mode2_100": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_1000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_10000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_100a00": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_1000d000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_2000000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_2005e60": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_2005e80": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_1c007000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "mode2_40000000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "planted_2000000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "planted_1000d000": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "planted_100a00": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "planted_2005e80": {
+    "status": "1d1a",
+    "data": ""
+  },
+  "marker": "a55ac33cdeadbeef",
+  "alive_final": true
+}

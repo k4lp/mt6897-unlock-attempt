@@ -1,0 +1,47 @@
+{
+  "me_id_trailer": "0000",
+  "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+  "soc_id_trailer": "0000",
+  "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+  "brom_log_trailer": "",
+  "brom_log": "",
+  "before": {
+    "hw_code": "12030000",
+    "read32": {
+      "status": "1d08",
+      "data": ""
+    },
+    "da0": {
+      "status": "0000",
+      "data": "00000000000000000000000000000000"
+    },
+    "cache": {
+      "status": "0000",
+      "data": "00000000"
+    },
+    "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+    "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+    "brom_log": "0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d"
+  },
+  "zeroize_echo": "f0",
+  "zeroize_response": "",
+  "alive_after_zeroize": true,
+  "after": {
+    "hw_code": "12030000",
+    "read32": {
+      "status": "1d08",
+      "data": ""
+    },
+    "da0": {
+      "status": "0000",
+      "data": "00000000000000000000000000000000"
+    },
+    "cache": {
+      "status": "0000",
+      "data": "00000000"
+    },
+    "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+    "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+    "brom_log": ""
+  }
+}

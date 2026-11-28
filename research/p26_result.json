@@ -1,0 +1,37 @@
+{
+  "hw_code": "12030000",
+  "hw_sw_ver": "8a00ca0000000000",
+  "target_config": "000000e70000",
+  "pl_cap": "",
+  "me_id": {
+    "length": 16,
+    "body": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+    "trailer": "0000"
+  },
+  "soc_id": {
+    "length": 32,
+    "body": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+    "trailer": "0000"
+  },
+  "log_df_first": {
+    "length": 69,
+    "body": "0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d",
+    "trailer": "0000"
+  },
+  "log_dd_second": {
+    "length": 0,
+    "body": "",
+    "trailer": ""
+  },
+  "sync_after_logs": true,
+  "desc_device": "12011001020000408d0e0300000100000001",
+  "desc_config": "09024300020100800009040000010202010105240010010424020f052406000105240103010705830340000109040100020a0000020705810200020007050102000200",
+  "desc_string0": "04030904",
+  "desc_string1": "260363006f006d006d005f0069006600260364006100740061005f0069006600805e02000000",
+  "desc_string2": "260364006100740061005f0069006600805e020000000000605e020000000000291121000403",
+  "desc_string3": "USBError(5, 'Input/Output Error')",
+  "desc_string4": "USBError(5, 'Input/Output Error')",
+  "desc_string5": "USBError(5, 'Input/Output Error')",
+  "c6_bare": "",
+  "c6_u16": "0000"
+}

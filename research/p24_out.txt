@@ -1,0 +1,31 @@
+waiting for 0e8d:0003 ...
+session up (attempt 1)
+
+########## 1 - 0xC6 PWR_READ16 with an address ##########
+0xC6 @0x00000000                             0 bytes: 
+0xC6 @0x00000004                             0 bytes: 
+0xC6 @0x00001000                             0 bytes: 
+0xC6 @0x00010000                             0 bytes: 
+0xC6 @0x00100a00                             0 bytes: 
+  echo mismatch sent=1000d000 got=1000d0
+0xC6 @0x1000d000                             0 bytes: 
+  echo mismatch sent=c6 got=
+0xC6 @0x1c007000: no echo
+
+########## 2 - 0xC8 cache control with arguments ##########
+  echo mismatch sent=c8 got=
+0xC8 none: no echo
+
+########## 3 - 0xC2 OLD_SLA_GET_RN ##########
+  echo mismatch sent=c2 got=00
+0xC2: no echo
+
+########## 4 - remaining PWR / OLD_SLA bytes, bare ##########
+  echo mismatch sent=c0 got=c6
+cmd 0xc0: no echo
+
+########## 5 - sanity: the gate is still where it was ##########
+  echo mismatch sent=da got=c8
+  echo mismatch sent=fd got=c2
+final pipe alive: False
+result: p24_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-125846-p24_pwr.log

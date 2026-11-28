@@ -1,0 +1,62 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+waiting for 0e8d:0003 ...
+  device not present (attempt 2)
+waiting for 0e8d:0003 ...
+session up (attempt 3)
+
+########## 1 - object width ##########
+mode3 write 8B @0                            status=0000 data=
+mode2 read 1B @0                             status=0000 data=a0
+mode2 read 2B @0                             status=0000 data=a0a1
+mode2 read 4B @0                             status=0000 data=a0a1a2a3
+mode2 read 8B @0                             status=0000 data=a0a1a2a3a4a5a6a7
+mode0 read 16B @0                            status=0000 data=00000000000000000000000000000000
+
+########## 2 - write a target pointer, read elsewhere ##########
+
+### target 0x2000000
+mode3 write 0x2000000                        status=0000 data=
+mode2 read 4B @0                             status=0000 data=00000002
+mode0 read 0x0                               status=0000 data=00000000000000000000000000000000
+mode0 read 0x4                               status=1d1c data=
+mode0 read 0x100                             status=1d1a data=
+mode0 read 0x10000                           status=1d1a data=
+mode0 read 0x2000000                         status=1d1a data=
+
+### target 0x1000d000
+mode3 write 0x1000d000                       status=0000 data=
+mode2 read 4B @0                             status=0000 data=00d00010
+mode0 read 0x0                               status=0000 data=00000000000000000000000000000000
+mode0 read 0x4                               status=1d1c data=
+mode0 read 0x100                             status=1d1a data=
+mode0 read 0x10000                           status=1d1a data=
+mode0 read 0x2000000                         status=1d1a data=
+
+### target 0x100a00
+mode3 write 0x100a00                         status=0000 data=
+mode2 read 4B @0                             status=0000 data=000a1000
+mode0 read 0x0                               status=0000 data=00000000000000000000000000000000
+mode0 read 0x4                               status=1d1c data=
+mode0 read 0x100                             status=1d1a data=
+mode0 read 0x10000                           status=1d1a data=
+mode0 read 0x2000000                         status=1d1a data=
+
+### target 0x2005e80
+mode3 write 0x2005e80                        status=0000 data=
+mode2 read 4B @0                             status=0000 data=805e0002
+mode0 read 0x0                               status=0000 data=00000000000000000000000000000000
+mode0 read 0x4                               status=1d1c data=
+mode0 read 0x100                             status=1d1a data=
+mode0 read 0x10000                           status=1d1a data=
+mode0 read 0x2000000                         status=1d1a data=
+
+########## 3 - direct reads with a 4-byte pointer in place ##########
+mode3 write 0x2000000                        status=0000 data=
+mode0 read 0x0 len=0x100                     status=1d1b data=
+mode0 read 0x1000 len=0x100                  status=1d1a data=
+mode0 read 0x10000 len=0x100                 status=1d1a data=
+mode0 read 0x100a00 len=0x100                status=1d1a data=
+mode0 read 0x2000000 len=0x100               status=1d1a data=
+final pipe alive: True
+result: p18_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124537-p18_cache.log

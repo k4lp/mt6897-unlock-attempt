@@ -1,0 +1,26 @@
+{
+  "brom_version": "05",
+  "bl_ver": "fe",
+  "hw_code": "0x1203",
+  "hw_subcode": "0x8a00",
+  "hw_ver": "0xca00",
+  "sw_ver": "0x0",
+  "target_config": "0xe7",
+  "target_flags": {
+    "SBC": true,
+    "SLA": true,
+    "DAA": true,
+    "EPP": false,
+    "ROOT_CERT_REQUIRED": false,
+    "MEM_READ_AUTH": true,
+    "MEM_WRITE_AUTH": true,
+    "CMD_C8_BLOCKED": true
+  },
+  "me_id": "xxxxxxxxxxxxxxxxxxxxxxxxdf6e32ff",
+  "soc_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx9a041fb6",
+  "pl_cap_raw": "fb",
+  "brom_log_dd": "0a0d46303a203130324220303030300a0d46373a203030303020303030300a0d56303a20303030302030303030205b303030315d0a0d44433a203030303020303030300a0d",
+  "read32_status": "1d08",
+  "brom_log_df_len": 0,
+  "alive_after_df": "True"
+}

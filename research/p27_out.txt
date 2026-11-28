@@ -1,0 +1,10 @@
+waiting for 0e8d:0003 ...
+session up (attempt 1)
+sync check (0xFD): fd12030000 -> in sync
+
+########## 0xC6 with a non-zero argument, fed two bytes at a time ##########
+0xC6 echo: c6
+  sent 0102 -> 2 bytes: 0102  (echo of the argument)
+  sent 0304 -> 2 bytes: 0304  (echo of the argument)
+aborted: USBError(5, 'Input/Output Error')
+result: p27_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-130910-p27_c6_framing.log

@@ -1,0 +1,58 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+session up (attempt 2)
+
+########## 1 - mode 0 window at address 0 ##########
+mode0 @0 len=0x01: status=0000 data=00
+mode0 @0 len=0x04: status=0000 data=00000000
+mode0 @0 len=0x08: status=0000 data=0000000000000000
+mode0 @0 len=0x10: status=0000 data=00000000000000000000000000000000
+mode0 @0 len=0x14: status=1d1b data=
+mode0 @0 len=0x18: status=1d1b data=
+mode0 @0 len=0x1c: status=1d1b data=
+mode0 @0 len=0x20: status=1d1b data=
+mode0 @0 len=0x21: status=1d1b data=
+mode0 @0 len=0x24: status=1d1b data=
+mode0 @0 len=0x40: status=1d1b data=
+
+########## 2 - mode 0 with unaligned / odd addresses ##########
+mode0 @0x0001 len=0x10: status=1d1c data=
+mode0 @0x0002 len=0x10: status=1d1c data=
+mode0 @0x0003 len=0x10: status=1d1c data=
+mode0 @0x0004 len=0x10: status=1d1c data=
+mode0 @0x0008 len=0x10: status=1d1c data=
+mode0 @0x000c len=0x10: status=1d1c data=
+mode0 @0x0010 len=0x10: status=1d1a data=
+mode0 @0x0014 len=0x10: status=1d1a data=
+mode0 @0x0018 len=0x10: status=1d1a data=
+mode0 @0x001c len=0x10: status=1d1a data=
+
+########## 3 - mode 2 across addresses (the untested gate) ##########
+mode2 @0x00000000: status=0000 data=00000000000000000000000000000000
+mode2 @0x00000004: status=0000 data=00000000000000000000000000000000
+mode2 @0x00000010: status=0000 data=00000000000000000000000000000000
+mode2 @0x00000100: status=1d1a data=
+mode2 @0x00001000: status=1d1a data=
+mode2 @0x00010000: status=1d1a data=
+mode2 @0x00100a00: status=1d1a data=
+mode2 @0x1000d000: status=1d1a data=
+mode2 @0x02000000: status=1d1a data=
+mode2 @0x02005e60: status=1d1a data=
+mode2 @0x02005e80: status=1d1a data=
+mode2 @0x1c007000: status=1d1a data=
+mode2 @0x40000000: status=1d1a data=
+
+########## 4 - plant a target address, then read it back with mode 2 ##########
+mode3 write 0x2000000: status=0000
+mode2 @0x2000000: status=1d1a data=
+mode3 write 0x1000d000: status=0000
+mode2 @0x1000d000: status=1d1a data=
+mode3 write 0x100a00: status=0000
+mode2 @0x100a00: status=1d1a data=
+mode3 write 0x2005e80: status=0000
+mode2 @0x2005e80: status=1d1a data=
+
+########## 5 - restore the marker, confirm mode 3 still writes ##########
+mode2 @0: status=0000 data=a55ac33cdeadbeef
+final pipe alive: True
+result: p23_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-125751-p23_modes.log

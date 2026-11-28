@@ -1,0 +1,21 @@
+waiting for 0e8d:0003 ...
+  device not present (attempt 1)
+waiting for 0e8d:0003 ...
+  device not present (attempt 2)
+waiting for 0e8d:0003 ...
+  device not present (attempt 3)
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+  handshake refused (attempt 4)
+handshake usb error USBTimeoutError(10060, 'Operation timed out')
+  handshake refused (attempt 5)
+session up (attempt 6)
+
+### version / identity
+  echo mismatch sent=ff got=05
+brom_version: no echo
+bl_ver: 0 bytes: 
+hw_code: 4 bytes: 12030000
+hw_sw_ver: 8 bytes: 8a00ca0000000000
+pl_cap: 0 bytes: 
+aborted: USBError(5, 'Input/Output Error')
+result: p10_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-123402-p10_harvest.log

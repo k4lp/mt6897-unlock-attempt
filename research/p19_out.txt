@@ -1,0 +1,25 @@
+  handshake refused (attempt 1)
+session up (attempt 2)
+
+########## 1 - 0xE3 first, then the gate ##########
+0xE3 status bytes: 7017
+  as BE: 0x7017   as LE: 0x1770
+0xE3: no trailing data
+READ32 0x2000000                   status=1d08 be=0x1d08 le=0x81d data=
+READ32 0x8000000                   status=1d08 be=0x1d08 le=0x81d data=
+READ32 0x0                         status=1d08 be=0x1d08 le=0x81d data=
+0xDA mode0 0x2000000               status=1d1a be=0x1d1a le=0x1a1d data=
+0xDA mode0 0x0                     status=0000 be=0x0 le=0x0 data=00000000000000000000000000000000
+0xDA mode0 0x10000                 status=1d1a be=0x1d1a le=0x1a1d data=
+pipe alive after 0xE3: True
+
+########## 2 - dummy auth, then the gate again ##########
+  send_auth rlen=00000100
+  send_auth status=0000
+  send_auth crc=0000 status=8005
+READ32 0x2000000 after auth        status=1d08 be=0x1d08 le=0x81d data=
+READ32 0x0 after auth              status=1d08 be=0x1d08 le=0x81d data=
+0xDA mode0 0x2000000 after auth    status=1d1a be=0x1d1a le=0x1a1d data=
+0xDA mode0 0x0 after auth          status=0000 be=0x0 le=0x0 data=00000000000000000000000000000000
+final pipe alive: True
+result: p19_result.json   log: C:\Users\Admin\Documents\BTROM\research\logs\20261114-124640-p19_sla_gate.log
